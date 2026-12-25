@@ -1,0 +1,2124 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shree Samarth — Aaple Sarkar Seva Kendra, Nandurbar</title>
+    <meta name="description" content="Shree Samarth Aaple Sarkar Seva Kendra, Kalyani Residential Homes, Nandurbar (Prop. Ganesh Koli) — 20 Government Certificates, Food License (FSSAI), Shop Act, Udyam Registration, Digital 7/12 & 8A, AgriStack Kisan Card, Welfare Schemes & CID Recruitment 2026.">
+
+    <!-- Google Fonts: Plus Jakarta Sans + Noto Sans Devanagari -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <style>
+        /* ==================== MODERN UIDAI DESIGN SYSTEM TOKENS ==================== */
+        :root, [data-theme="light"] {
+            --bg-page: #FFFFFF;
+            --bg-top-strip: #231F52;
+            --bg-header: #FFFFFF;
+            --bg-navbar: #F1F2F8;
+            --bg-marquee: #2B2663;
+            --bg-section-soft: #F0F1F8;
+            --bg-card: #FFFFFF;
+            --bg-card-subtle: #F7F8FC;
+            --bg-lavender-card: #F1F2FA;
+            --bg-mint-card: #ECF7F0;
+            --bg-constellation: #F3F4FB;
+            --bg-hero-grad: linear-gradient(125deg, #F3EBE1 0%, #FAF5EE 56%, #ECEAF6 100%);
+            --bg-eco-grad: linear-gradient(135deg, #F5F4FC 0%, #FDF2F6 100%);
+            --bg-footer: #FFFFFF;
+            --bg-copyright: #ECECF6;
+
+            --border-card: #E2E5F0;
+            --border-outline: #4F4980;
+            --border-circle: #8E8CA8;
+            --border-mint: #CBE7D5;
+
+            --text-primary: #1A1836;
+            --text-secondary: #4D4B66;
+            --text-muted: #74728D;
+            --text-brand: #231F52;
+            --text-footer-brand: #5B273A;
+
+            --accent-solid: #231F52;
+            --accent-hover: #19153D;
+            --card-shadow-hover: 0 10px 26px rgba(35, 31, 82, 0.08);
+            --mandala-opacity: 0.05;
+        }
+
+        [data-theme="dark"] {
+            --bg-page: #09090B;
+            --bg-top-strip: #0F1016;
+            --bg-header: #111216;
+            --bg-navbar: #181A20;
+            --bg-marquee: #1C1F2B;
+            --bg-section-soft: #131419;
+            --bg-card: #1B1D24;
+            --bg-card-subtle: #21242D;
+            --bg-lavender-card: #161822;
+            --bg-mint-card: #112219;
+            --bg-constellation: #151722;
+            --bg-hero-grad: linear-gradient(125deg, #15161E 0%, #1E1C2A 58%, #161926 100%);
+            --bg-eco-grad: linear-gradient(135deg, #171923 0%, #221B24 100%);
+            --bg-footer: #0F1015;
+            --bg-copyright: #161820;
+
+            --border-card: #272932;
+            --border-outline: #818CF8;
+            --border-circle: #555972;
+            --border-mint: #1E3E2E;
+
+            --text-primary: #F4F5F8;
+            --text-secondary: #B4B7C9;
+            --text-muted: #84889E;
+            --text-brand: #A5B4FC;
+            --text-footer-brand: #E5AEC0;
+
+            --accent-solid: #4F46E5;
+            --accent-hover: #4338CA;
+            --card-shadow-hover: 0 12px 28px rgba(0, 0, 0, 0.55);
+            --mandala-opacity: 0.04;
+        }
+
+        html {
+            font-size: 16px;
+            transition: font-size 0.15s ease;
+        }
+
+        body {
+            background-color: var(--bg-page);
+            color: var(--text-primary);
+            font-family: 'Plus Jakarta Sans', 'Noto Sans Devanagari', system-ui, -apple-system, sans-serif;
+            transition: background-color 0.25s ease, color 0.25s ease;
+            overflow-x: hidden;
+        }
+
+        /* Mandala Lattice Soft Lavender Section Container */
+        .mandala-section {
+            background-color: var(--bg-section-soft);
+            border: 1px solid var(--border-card);
+            border-radius: 20px;
+            position: relative;
+            overflow: hidden;
+        }
+        .mandala-section::before {
+            content: "";
+            position: absolute;
+            inset: 0;
+            pointer-events: none;
+            opacity: var(--mandala-opacity);
+            background-image: url("data:image/svg+xml,%3Csvg width='72' height='72' viewBox='0 0 72 72' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='%23231F52' stroke-width='1'%3E%3Ccircle cx='36' cy='36' r='22'/%3E%3Ccircle cx='36' cy='36' r='10'/%3E%3Cpath d='M36 4 L44 28 L68 36 L44 44 L36 68 L28 44 L4 36 L28 28 Z'/%3E%3C/g%3E%3C/svg%3E");
+            background-size: 72px 72px;
+        }
+
+        /* Pure White Card with Uniform 1px Solid Border (NO colored top stripes) */
+        .uidai-card {
+            background-color: var(--bg-card);
+            border: 1px solid var(--border-card);
+            border-radius: 16px;
+            transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+        }
+        .uidai-card-interactive:hover {
+            transform: translateY(-2px);
+            box-shadow: var(--card-shadow-hover);
+            border-color: var(--accent-solid);
+        }
+
+        /* Circular Right Arrow Hover Button */
+        .circle-arrow {
+            width: 36px;
+            height: 36px;
+            border-radius: 9999px;
+            border: 1px solid var(--border-circle);
+            color: var(--text-brand);
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            transition: all 0.2s ease;
+            flex-shrink: 0;
+        }
+        .uidai-card-interactive:hover .circle-arrow {
+            background-color: var(--accent-solid);
+            border-color: var(--accent-solid);
+            color: #FFFFFF;
+        }
+
+        /* Pill Buttons */
+        .btn-pill-solid {
+            background-color: var(--accent-solid);
+            color: #FFFFFF;
+            border-radius: 9999px;
+            transition: background-color 0.2s ease, transform 0.15s ease;
+        }
+        .btn-pill-solid:hover {
+            background-color: var(--accent-hover);
+        }
+
+        .btn-pill-outline {
+            border: 1px solid var(--border-outline);
+            color: var(--text-brand);
+            background-color: transparent;
+            border-radius: 9999px;
+            transition: all 0.2s ease;
+        }
+        .btn-pill-outline:hover {
+            background-color: var(--accent-solid);
+            border-color: var(--accent-solid);
+            color: #FFFFFF;
+        }
+
+        /* Pastel Utility & Ecosystem Cards */
+        .card-lavender {
+            background-color: var(--bg-lavender-card);
+            border: 1px solid var(--border-card);
+            border-radius: 18px;
+        }
+        .card-mint {
+            background-color: var(--bg-mint-card);
+            border: 1px solid var(--border-mint);
+            border-radius: 18px;
+        }
+        .card-eco {
+            background: var(--bg-eco-grad);
+            border: 1px solid var(--border-card);
+            border-radius: 16px;
+            transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+        }
+        .card-eco:hover {
+            transform: translateY(-2px);
+            box-shadow: var(--card-shadow-hover);
+            border-color: var(--accent-solid);
+        }
+
+        /* Typography Helpers */
+        .txt-primary { color: var(--text-primary); }
+        .txt-secondary { color: var(--text-secondary); }
+        .txt-muted { color: var(--text-muted); }
+        .txt-brand { color: var(--text-brand); }
+
+        /* Auto-Scrolling Advertisement Patti (Marquee) */
+        .marquee-wrap {
+            background-color: var(--bg-marquee);
+            color: #FFFFFF;
+            overflow: hidden;
+        }
+        .marquee-track {
+            display: flex;
+            width: max-content;
+            animation: scrollMarquee 48s linear infinite;
+        }
+        .marquee-wrap:hover .marquee-track {
+            animation-play-state: paused;
+        }
+        @keyframes scrollMarquee {
+            0% { transform: translateX(0); }
+            100% { transform: translateX(-50%); }
+        }
+
+        .no-scrollbar::-webkit-scrollbar { display: none; }
+        .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    </style>
+</head>
+<body class="antialiased min-h-screen flex flex-col">
+
+    <!-- ==================== ROW 1: TOP MINI ACCESSIBILITY STRIP (ONLY PLACE FOR THEME & LANGUAGE) ==================== -->
+    <div class="text-white text-[12px] sm:text-[13px]" style="background-color: var(--bg-top-strip);">
+        <div class="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8 h-10 flex items-center justify-between gap-2">
+            <!-- Left: Skip to Main Content -->
+            <div class="flex items-center gap-4 min-w-0">
+                <a href="#main-view" class="hover:underline text-white/95 font-medium truncate" data-i18n="skip_main">
+                    Skip to Main Content
+                </a>
+            </div>
+
+            <!-- Right: Font Size (A-, A, A+), Theme Toggle, Language Toggle -->
+            <div class="flex items-center gap-2 sm:gap-2.5 shrink-0">
+                <div class="hidden sm:flex items-center gap-0.5 border border-white/25 rounded-md px-1 py-0.5" role="group" aria-label="Font size controls">
+                    <button id="fontDecBtn" type="button" class="px-1.5 hover:bg-white/15 rounded text-[11px] font-bold cursor-pointer" title="Decrease font size">A-</button>
+                    <button id="fontResetBtn" type="button" class="px-1.5 hover:bg-white/15 rounded text-[11px] font-bold cursor-pointer" title="Reset font size">A</button>
+                    <button id="fontIncBtn" type="button" class="px-1.5 hover:bg-white/15 rounded text-[11px] font-bold cursor-pointer" title="Increase font size">A+</button>
+                </div>
+
+                <!-- Theme Toggle (ONLY HERE) -->
+                <button id="themeToggleBtn" type="button" aria-label="Toggle Light or Dark Theme"
+                        class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-md bg-white/10 hover:bg-white/20 text-white font-semibold transition cursor-pointer">
+                    <svg id="sunIcon" class="w-3.5 h-3.5 text-amber-300 hidden" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
+                    <svg id="moonIcon" class="w-3.5 h-3.5 text-indigo-200" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+                    <span id="themeLabel" class="text-[11px] sm:text-xs">Dark</span>
+                </button>
+
+                <!-- Language Toggle (ONLY HERE) -->
+                <button id="langToggleBtn" type="button" aria-label="Switch Language"
+                        class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-md bg-white/10 hover:bg-white/20 text-white font-semibold transition cursor-pointer">
+                    <span class="text-[11px] font-extrabold">अA</span>
+                    <span id="langLabel" class="text-[11px] sm:text-xs">मराठी</span>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- ==================== ROW 2: MAIN HEADER (PURE TYPOGRAPHY — ZERO LOGOS) ==================== -->
+    <header class="border-b transition-colors" style="background-color: var(--bg-header); border-color: var(--border-card);">
+        <div class="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8 py-3.5 sm:py-4 flex items-center justify-between gap-4">
+            <!-- Left: Pure Typography Brand Title (NO logo, NO icon box) -->
+            <a href="#home" class="block min-w-0 group">
+                <h1 id="brandTitle" class="text-lg sm:text-xl md:text-2xl font-extrabold txt-brand leading-tight tracking-tight truncate group-hover:opacity-90">
+                    Shree Samarth
+                </h1>
+                <p id="brandSubtitle" class="text-[11px] sm:text-xs font-semibold txt-secondary truncate mt-0.5">
+                    Aaple Sarkar Seva Kendra • Nandurbar
+                </p>
+            </a>
+
+            <!-- Right (Desktop): Single Clean Rounded Global Search Bar -->
+            <div class="hidden md:block relative w-80 lg:w-96 shrink-0">
+                <div class="relative">
+                    <input type="text" id="globalSearchInput" autocomplete="off"
+                           class="w-full pl-4 pr-10 py-2.5 text-sm rounded-full border transition focus:outline-none focus:ring-2 focus:ring-[#231F52]"
+                           style="background-color: var(--bg-card-subtle); border-color: var(--border-card); color: var(--text-primary);"
+                           placeholder="Search services, certificates...">
+                    <span class="absolute inset-y-0 right-0 pr-3.5 flex items-center txt-muted pointer-events-none">
+                        <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+                    </span>
+                </div>
+                <div id="globalSearchDropdown" class="hidden absolute left-0 right-0 top-full mt-1.5 rounded-2xl border shadow-xl z-50 max-h-80 overflow-y-auto"
+                     style="background-color: var(--bg-card); border-color: var(--border-card);">
+                </div>
+            </div>
+
+            <!-- Right (Mobile/Tablet): Search Toggle + Hamburger Menu -->
+            <div class="flex md:hidden items-center gap-1.5 shrink-0">
+                <button id="mobileSearchToggle" type="button" aria-label="Search Services"
+                        class="w-10 h-10 rounded-xl flex items-center justify-center txt-brand hover:bg-black/5 transition cursor-pointer">
+                    <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+                </button>
+                <button id="mobileMenuToggle" type="button" aria-label="Open Navigation Menu"
+                        class="w-10 h-10 rounded-xl flex items-center justify-center txt-brand hover:bg-black/5 transition cursor-pointer">
+                    <svg id="hamburgerIcon" class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="4" x2="20" y1="12" y2="12"/><line x1="4" x2="20" y1="6" y2="6"/><line x1="4" x2="20" y1="18" y2="18"/></svg>
+                    <svg id="closeMenuIcon" class="w-6 h-6 hidden" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Expandable Search Panel -->
+        <div id="mobileSearchPanel" class="hidden md:hidden px-3 pb-3 border-t relative" style="border-color: var(--border-card);">
+            <div class="relative mt-2.5">
+                <input type="text" id="mobileSearchInput" autocomplete="off"
+                       class="w-full pl-4 pr-10 py-2.5 text-sm rounded-full border focus:outline-none focus:ring-2 focus:ring-[#231F52]"
+                       style="background-color: var(--bg-card-subtle); border-color: var(--border-card); color: var(--text-primary);"
+                       placeholder="Search services, certificates...">
+                <span class="absolute right-3.5 top-1/2 -translate-y-1/2 txt-muted pointer-events-none">
+                    <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+                </span>
+            </div>
+            <div id="mobileSearchDropdown" class="hidden mt-1.5 rounded-2xl border shadow-lg max-h-64 overflow-y-auto"
+                 style="background-color: var(--bg-card); border-color: var(--border-card);">
+            </div>
+        </div>
+    </header>
+
+    <!-- ==================== ROW 3: PRIMARY NAVIGATION BAR (5 FULL PAGES) ==================== -->
+    <nav class="sticky top-0 z-40 border-b transition-colors" style="background-color: var(--bg-navbar); border-color: var(--border-card);">
+        <div class="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8">
+            <div id="desktopNavLinks" class="hidden md:flex items-center gap-1.5 h-12 text-[13px] font-semibold">
+                <!-- Populated via JS -->
+            </div>
+        </div>
+
+        <!-- Mobile Slide-Down Menu Drawer -->
+        <div id="mobileNavPanel" class="hidden md:hidden border-t px-3 py-3 space-y-1 text-sm font-semibold"
+             style="background-color: var(--bg-card); border-color: var(--border-card);">
+            <!-- Populated via JS -->
+        </div>
+    </nav>
+
+    <!-- ==================== ROW 4: AUTO-SCROLLING ADVERTISEMENT PATTI (MARQUEE) ==================== -->
+    <div class="marquee-wrap py-2 text-xs sm:text-[13px] font-medium" aria-label="Announcements">
+        <div id="marqueeTrack" class="marquee-track"></div>
+    </div>
+
+    <!-- ==================== MAIN SPA VIEW CONTAINER (6 DEDICATED FULL PAGES) ==================== -->
+    <main id="main-view" class="flex-1 w-full max-w-7xl mx-auto px-3 sm:px-6 lg:px-8 py-6 sm:py-8">
+        <!-- Active Page Rendered Here -->
+    </main>
+
+    <!-- ==================== EDITORIAL FOOTER (ZERO LOGOS, ZERO TOTAL VISITORS COUNTER) ==================== -->
+    <footer class="mt-12 border-t transition-colors" style="background-color: var(--bg-footer); border-color: var(--border-card);">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-10 pb-8">
+            <!-- Top Row: Pure Typography Brand + Uniform SVG Contact Icons -->
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pb-7 border-b" style="border-color: var(--border-card);">
+                <a href="#home" class="block group">
+                    <p class="text-base sm:text-lg font-extrabold txt-brand tracking-tight" data-i18n="brand_short">Shree Samarth</p>
+                    <p class="text-xs txt-muted mt-0.5" data-i18n="brand_sub">Aaple Sarkar Seva Kendra • Nandurbar</p>
+                </a>
+
+                <div class="flex items-center gap-2.5 txt-secondary">
+                    <a href="tel:+919403355436" aria-label="Call Center"
+                       class="w-9 h-9 rounded-full border flex items-center justify-center hover:txt-brand hover:border-indigo-500 transition" style="border-color: var(--border-card);">
+                        <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                    </a>
+                    <a href="https://wa.me/919403355436" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"
+                       class="w-9 h-9 rounded-full border flex items-center justify-center hover:text-emerald-600 hover:border-emerald-500 transition" style="border-color: var(--border-card);">
+                        <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor"><path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.14 1.59 5.95L0 24l6.33-1.66a11.86 11.86 0 0 0 5.73 1.46h.01c6.56 0 11.9-5.34 11.9-11.9 0-3.18-1.24-6.17-3.45-8.42ZM12.07 21.8h-.01a9.86 9.86 0 0 1-5.03-1.38l-.36-.21-3.76.99 1-3.66-.24-.38a9.85 9.85 0 0 1-1.51-5.26c0-5.45 4.44-9.89 9.9-9.89 2.64 0 5.13 1.03 7 2.9a9.84 9.84 0 0 1 2.9 7c0 5.45-4.44 9.89-9.89 9.89Zm5.43-7.41c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.22 3.08.15.2 2.1 3.21 5.09 4.5.71.31 1.27.49 1.7.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35Z"/></svg>
+                    </a>
+                    <a href="#contact" aria-label="Center Location"
+                       class="w-9 h-9 rounded-full border flex items-center justify-center hover:txt-brand hover:border-indigo-500 transition" style="border-color: var(--border-card);">
+                        <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Middle Row: 4 Navigation Columns -->
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-6 sm:gap-8 py-8 border-b text-xs sm:text-[13px]" style="border-color: var(--border-card);">
+                <div>
+                    <h4 class="font-bold txt-primary mb-3" data-i18n="f_col1">Certificates</h4>
+                    <ul class="space-y-2 txt-secondary">
+                        <li><a href="#service/income-cert" class="hover:txt-brand hover:underline" data-i18n="f_inc">Income Certificate</a></li>
+                        <li><a href="#service/caste-state" class="hover:txt-brand hover:underline" data-i18n="f_caste">State Caste Certificate</a></li>
+                        <li><a href="#service/non-creamy-layer" class="hover:txt-brand hover:underline" data-i18n="f_ncl">Non-Creamy Layer</a></li>
+                        <li><a href="#service/domicile" class="hover:txt-brand hover:underline" data-i18n="f_dom">Age &amp; Domicile</a></li>
+                        <li><a href="#service/marriage-reg" class="hover:txt-brand hover:underline" data-i18n="f_mar">Marriage Registration</a></li>
+                        <li><a href="#service/gazette" class="hover:txt-brand hover:underline" data-i18n="f_gaz">Maharashtra Gazette</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-bold txt-primary mb-3" data-i18n="f_col2">Business &amp; Land</h4>
+                    <ul class="space-y-2 txt-secondary">
+                        <li><a href="#service/food-license" class="hover:txt-brand hover:underline" data-i18n="f_food">Food License (FSSAI)</a></li>
+                        <li><a href="#service/shop-act" class="hover:txt-brand hover:underline" data-i18n="f_shop">Shop Act License</a></li>
+                        <li><a href="#service/udyam" class="hover:txt-brand hover:underline" data-i18n="f_udyam">Udyam Registration</a></li>
+                        <li><a href="#service/digital-712" class="hover:txt-brand hover:underline" data-i18n="f_712">Digital 7/12 &amp; 8A</a></li>
+                        <li><a href="#service/kisan-card" class="hover:txt-brand hover:underline" data-i18n="f_kisan">AgriStack Kisan Card</a></li>
+                        <li><a href="#service/farmer-cert" class="hover:txt-brand hover:underline" data-i18n="f_shetkari">Farmer Certificate</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-bold txt-primary mb-3" data-i18n="f_col3">Schemes &amp; Loans</h4>
+                    <ul class="space-y-2 txt-secondary">
+                        <li><a href="#service/shravan-bal" class="hover:txt-brand hover:underline" data-i18n="f_shravan">Shravan Bal Yojana</a></li>
+                        <li><a href="#service/sanjay-gandhi" class="hover:txt-brand hover:underline" data-i18n="f_sanjay">Sanjay Gandhi Niradhar</a></li>
+                        <li><a href="#service/vidya-lakshmi" class="hover:txt-brand hover:underline" data-i18n="f_vidya">PM Vidyalakshmi Loan</a></li>
+                        <li><a href="#recruitment" class="hover:txt-brand hover:underline" data-i18n="f_cid">CID Recruitment 2026</a></li>
+                        <li><a href="#service/digital-cyber-seva" class="hover:txt-brand hover:underline" data-i18n="f_csc">Digital, PAN &amp; Cyber Seva</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-bold txt-primary mb-3" data-i18n="f_col4">Portal Links</h4>
+                    <ul class="space-y-2 txt-secondary">
+                        <li><a href="#home" class="hover:txt-brand hover:underline" data-i18n="nav_home">Home</a></li>
+                        <li><a href="#services" class="hover:txt-brand hover:underline" data-i18n="nav_services">All Services</a></li>
+                        <li><a href="#recruitment" class="hover:txt-brand hover:underline" data-i18n="nav_recruitment">Recruitment</a></li>
+                        <li><a href="#guides" class="hover:txt-brand hover:underline" data-i18n="nav_guides">Guides &amp; FAQs</a></li>
+                        <li><a href="#contact" class="hover:txt-brand hover:underline" data-i18n="nav_contact">Contact Us</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Bottom Info Row (Office Details, Timings, Contact — ZERO Visitor Counter) -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 py-8 items-start">
+                <div class="space-y-1.5">
+                    <h3 class="text-xl sm:text-2xl font-extrabold leading-tight" style="color: var(--text-footer-brand);" data-i18n="footer_hq">
+                        Shree Samarth Seva Kendra
+                    </h3>
+                    <p class="text-xs sm:text-sm font-bold txt-primary pt-1" data-i18n="prop_full">Prop. Ganesh Koli</p>
+                    <p class="text-xs sm:text-sm txt-secondary leading-relaxed" data-i18n="addr_full">
+                        Kalyani Residential Homes, Nandurbar, Maharashtra
+                    </p>
+                </div>
+
+                <div class="space-y-2.5 text-xs sm:text-sm">
+                    <h4 class="font-bold txt-primary" data-i18n="f_timings_lbl">Office Hours</h4>
+                    <div class="flex items-start gap-2.5 txt-secondary">
+                        <svg class="w-4 h-4 txt-brand shrink-0 mt-0.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                        <span data-i18n="f_timings_val">Mon – Sat: 9:30 AM – 8:00 PM</span>
+                    </div>
+                    <div class="flex items-start gap-2.5 txt-secondary">
+                        <svg class="w-4 h-4 txt-brand shrink-0 mt-0.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+                        <span data-i18n="addr_full">Kalyani Residential Homes, Nandurbar, Maharashtra</span>
+                    </div>
+                </div>
+
+                <div class="space-y-3 text-xs sm:text-sm">
+                    <h4 class="font-bold txt-primary" data-i18n="f_contact_lbl">Contact Helpline</h4>
+                    <a href="tel:+919403355436" class="flex items-center gap-2.5 txt-primary hover:txt-brand font-extrabold">
+                        <svg class="w-4 h-4 txt-brand shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                        <span>+91 9403355436</span>
+                    </a>
+                    <a href="https://wa.me/919403355436" target="_blank" rel="noopener noreferrer" class="flex items-center gap-2.5 txt-secondary hover:text-emerald-600 font-semibold">
+                        <svg class="w-4 h-4 text-emerald-600 shrink-0" viewBox="0 0 24 24" fill="currentColor"><path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.14 1.59 5.95L0 24l6.33-1.66a11.86 11.86 0 0 0 5.73 1.46h.01c6.56 0 11.9-5.34 11.9-11.9 0-3.18-1.24-6.17-3.45-8.42ZM12.07 21.8h-.01a9.86 9.86 0 0 1-5.03-1.38l-.36-.21-3.76.99 1-3.66-.24-.38a9.85 9.85 0 0 1-1.51-5.26c0-5.45 4.44-9.89 9.9-9.89 2.64 0 5.13 1.03 7 2.9a9.84 9.84 0 0 1 2.9 7c0 5.45-4.44 9.89-9.89 9.89Z"/></svg>
+                        <span data-i18n="f_wa_inquiry">Quick Inquiry on WhatsApp</span>
+                    </a>
+                    <a href="#contact" class="inline-flex items-center gap-1.5 text-xs font-bold txt-brand hover:underline pt-1" data-i18n="f_open_contact">
+                        Open Contact Page →
+                    </a>
+                </div>
+            </div>
+
+            <!-- Copyright Strip -->
+            <div class="rounded-xl px-4 py-3 text-center text-xs txt-secondary font-medium" style="background-color: var(--bg-copyright);">
+                <span data-i18n="copyright_strip">© 2026 Shree Samarth Aaple Sarkar Seva Kendra, Nandurbar • All Rights Reserved</span>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ==================== FLOATING HELPER PILL (CLEAN CHAT SVG ICON, NO MASCOT) ==================== -->
+    <a href="#contact" aria-label="Ask Me Anything"
+       class="fixed bottom-4 right-4 z-40 inline-flex items-center gap-2.5 pl-4 pr-3 py-2.5 rounded-full text-white shadow-xl transition hover:scale-105"
+       style="background-color: var(--accent-solid);">
+        <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg>
+        <span class="text-xs sm:text-sm font-bold tracking-tight" data-i18n="floating_ask">Ask Me Anything!</span>
+    </a>
+
+    <!-- ==================== TOAST NOTIFICATION ==================== -->
+    <div id="toast" class="fixed bottom-20 left-1/2 -translate-x-1/2 z-50 hidden bg-[#231F52] text-white px-5 py-2.5 rounded-full shadow-2xl text-xs sm:text-sm font-semibold flex items-center gap-2">
+        <svg class="w-4 h-4 text-emerald-400 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+        <span id="toastMessage"></span>
+    </div>
+
+    <!-- ==================== APPLICATION SCRIPT ==================== -->
+    <script>
+        // ==================== 1. UNIFORM INLINE SVG ICONS ====================
+        const ICONS = {
+            home: `<svg class="w-[18px] h-[18px]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>`,
+            grid: `<svg class="w-[18px] h-[18px]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect width="7" height="7" x="3" y="3" rx="1"/><rect width="7" height="7" x="14" y="3" rx="1"/><rect width="7" height="7" x="14" y="14" rx="1"/><rect width="7" height="7" x="3" y="14" rx="1"/></svg>`,
+            briefcase: `<svg class="w-[18px] h-[18px]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="14" x="2" y="7" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>`,
+            help: `<svg class="w-[18px] h-[18px]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><path d="M12 17h.01"/></svg>`,
+            phone: `<svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>`,
+            whatsapp: `<svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor"><path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.14 1.59 5.95L0 24l6.33-1.66a11.86 11.86 0 0 0 5.73 1.46h.01c6.56 0 11.9-5.34 11.9-11.9 0-3.18-1.24-6.17-3.45-8.42ZM12.07 21.8h-.01a9.86 9.86 0 0 1-5.03-1.38l-.36-.21-3.76.99 1-3.66-.24-.38a9.85 9.85 0 0 1-1.51-5.26c0-5.45 4.44-9.89 9.9-9.89 2.64 0 5.13 1.03 7 2.9a9.84 9.84 0 0 1 2.9 7c0 5.45-4.44 9.89-9.89 9.89Zm5.43-7.41c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.22 3.08.15.2 2.1 3.21 5.09 4.5.71.31 1.27.49 1.7.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35Z"/></svg>`,
+            pin: `<svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>`,
+            clock: `<svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>`,
+            user: `<svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>`,
+            arrowRight: `<svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>`,
+            arrowLeft: `<svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m12 19-7-7 7-7"/><path d="M19 12H5"/></svg>`,
+            chevronLeft: `<svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6"/></svg>`,
+            chevronRight: `<svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg>`,
+            chevronDown: `<svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>`,
+            copy: `<svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect width="14" height="14" x="8" y="8" rx="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></svg>`,
+            file: `<svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14.5 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7.5L14.5 2z"/><polyline points="14 2 14 8 20 8"/><line x1="16" x2="8" y1="13" y2="13"/><line x1="16" x2="8" y1="17" y2="17"/></svg>`,
+            store: `<svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m2 7 4.41-4.41A2 2 0 0 1 7.83 2h8.34a2 2 0 0 1 1.42.59L22 7"/><path d="M4 12v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8"/><path d="M15 22v-4a2 2 0 0 0-2-2h-2a2 2 0 0 0-2 2v4"/><path d="M2 7h20"/></svg>`,
+            sprout: `<svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"/></svg>`,
+            shield: `<svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>`,
+            grad: `<svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>`,
+            heart: `<svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg>`,
+            laptop: `<svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 16V7a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v9m16 0H4m16 0 1.28 2.55a1 1 0 0 1-.9 1.45H3.62a1 1 0 0 1-.9-1.45L4 16"/></svg>`,
+            pause: `<svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="6" y="4" width="4" height="16"/><rect x="14" y="4" width="4" height="16"/></svg>`,
+            play: `<svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polygon points="6 3 20 12 6 21 6 3"/></svg>`,
+            info: `<svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></svg>`
+        };
+
+        // ==================== 2. BILINGUAL DICTIONARY (ENGLISH DEFAULT <-> MARATHI) ====================
+        const i18n = {
+            en: {
+                skip_main: "Skip to Main Content",
+                brand_short: "Shree Samarth",
+                brand_full: "Shree Samarth Aaple Sarkar Seva Kendra",
+                brand_sub: "Aaple Sarkar Seva Kendra • Nandurbar",
+                prop_full: "Prop. Ganesh Koli",
+                addr_full: "Kalyani Residential Homes, Nandurbar, Maharashtra",
+                nav_home: "Home",
+                nav_services: "All Services",
+                nav_recruitment: "Recruitment",
+                nav_guides: "Guides & FAQs",
+                nav_contact: "Contact Us",
+                search_ph: "Search services, certificates...",
+                f_col1: "Certificates", f_col2: "Business & Land", f_col3: "Schemes & Loans", f_col4: "Portal Links",
+                f_inc: "Income Certificate", f_caste: "State Caste Certificate", f_ncl: "Non-Creamy Layer", f_dom: "Age & Domicile", f_mar: "Marriage Registration", f_gaz: "Maharashtra Gazette",
+                f_food: "Food License (FSSAI)", f_shop: "Shop Act License", f_udyam: "Udyam Registration", f_712: "Digital 7/12 & 8A", f_kisan: "AgriStack Kisan Card", f_shetkari: "Farmer Certificate",
+                f_shravan: "Shravan Bal Yojana", f_sanjay: "Sanjay Gandhi Niradhar", f_vidya: "PM Vidyalakshmi Loan", f_cid: "CID Recruitment 2026", f_csc: "Digital, PAN & Cyber Seva",
+                footer_hq: "Shree Samarth Seva Kendra", f_timings_lbl: "Office Hours",
+                f_timings_val: "Mon – Sat: 9:30 AM – 8:00 PM", f_contact_lbl: "Contact Helpline",
+                f_wa_inquiry: "Quick Inquiry on WhatsApp", f_open_contact: "Open Contact Page →",
+                copyright_strip: "© 2026 Shree Samarth Aaple Sarkar Seva Kendra, Nandurbar • All Rights Reserved",
+                floating_ask: "Ask Me Anything!",
+                back_btn: "Back",
+                docs_word: "Documents",
+                ready_counter: (a, b) => `${a} / ${b} Documents Ready`,
+                toast_copied: "Document checklist copied to clipboard!"
+            },
+            mr: {
+                skip_main: "मुख्य मजकुरावर जा",
+                brand_short: "श्री समर्थ",
+                brand_full: "श्री समर्थ आपले सरकार सेवा केंद्र",
+                brand_sub: "आपले सरकार सेवा केंद्र • नंदुरबार",
+                prop_full: "प्रो. प्रा. गणेश कोळी",
+                addr_full: "कल्याणी रेसिडेन्शल होम्स, नंदुरबार, महाराष्ट्र",
+                nav_home: "मुखपृष्ठ",
+                nav_services: "सर्व सेवा",
+                nav_recruitment: "नोकरी भरती",
+                nav_guides: "मार्गदर्शन व प्रश्न",
+                nav_contact: "संपर्क",
+                search_ph: "सेवा, दाखले शोधा...",
+                f_col1: "शासकीय दाखले", f_col2: "व्यवसाय व जमीन", f_col3: "योजना व कर्ज", f_col4: "पोर्टल लिंक",
+                f_inc: "उत्पन्न प्रमाणपत्र", f_caste: "जातीचा दाखला", f_ncl: "नॉन क्रिमीलेयर", f_dom: "वय व अधिवास", f_mar: "विवाह नोंदणी", f_gaz: "महाराष्ट्र राजपत्र",
+                f_food: "फूड लायसन्स (FSSAI)", f_shop: "शॉप ॲक्ट लायसन्स", f_udyam: "उद्यम नोंदणी", f_712: "डिजिटल ७/१२ व ८अ", f_kisan: "AgriStack किसान कार्ड", f_shetkari: "शेतकरी दाखला",
+                f_shravan: "श्रावण बाळ योजना", f_sanjay: "संजय गांधी निराधार", f_vidya: "पीएम विद्यालक्ष्मी कर्ज", f_cid: "CID भरती २०२६", f_csc: "डिजिटल, पॅन व सायबर सेवा",
+                footer_hq: "श्री समर्थ सेवा केंद्र", f_timings_lbl: "कार्यालयीन वेळ",
+                f_timings_val: "सोम – शनि: सकाळी ९:३० ते रात्री ८:००", f_contact_lbl: "संपर्क हेल्पलाईन",
+                f_wa_inquiry: "WhatsApp वर त्वरित चौकशी करा", f_open_contact: "संपर्क पृष्ठ पहा →",
+                copyright_strip: "© २०२६ श्री समर्थ आपले सरकार सेवा केंद्र, नंदुरबार • सर्व हक्क राखीव",
+                floating_ask: "काहीही विचारा!",
+                back_btn: "मागे जा",
+                docs_word: "कागदपत्रे",
+                ready_counter: (a, b) => `${a} / ${b} कागदपत्रे तयार`,
+                toast_copied: "कागदपत्रांची यादी कॉपी झाली आहे!"
+            }
+        };
+
+        // ==================== 3. CATEGORIES, HERO SLIDES & MARQUEE ====================
+        const categories = [
+            { id: "all", en: "All (20)", mr: "सर्व (२०)" },
+            { id: "govt", en: "Certificates (9)", mr: "शासकीय दाखले (९)" },
+            { id: "business", en: "Business Licenses (3)", mr: "व्यवसाय परवाने (३)" },
+            { id: "farmer", en: "Farmer & Land (4)", mr: "शेतकरी व जमीन (४)" },
+            { id: "welfare", en: "Welfare & Loans (4)", mr: "योजना व कर्ज (४)" }
+        ];
+
+        const heroSlides = [
+            {
+                tag: { en: "Aaple Sarkar Citizen Services", mr: "आपले सरकार नागरिक सेवा" },
+                title: { en: "All Government Certificates & Online Services Under One Roof.", mr: "सर्व शासकीय दाखले व ऑनलाईन सेवा आता एकाच छताखाली." },
+                sub: { en: "Fast, accurate online applications for Income, State & Central Caste, Non-Creamy Layer, Domicile, Marriage & Gazette.", mr: "उत्पन्न, राज्य व केंद्र जातीचा दाखला, नॉन क्रिमीलेयर, अधिवास, विवाह नोंदणी व राजपत्रासाठी अचूक सेवा." },
+                cta: { en: "Explore All 20 Services", mr: "सर्व २० सेवा पहा" },
+                href: "#services"
+            },
+            {
+                tag: { en: "Business Starter Combo", mr: "व्यवसाय नोंदणी सेवा" },
+                title: { en: "Starting a Business? Get Shop Act, Udyam & Food License (FSSAI).", mr: "नवीन व्यवसाय सुरू करताय? शॉप ॲक्ट, उद्यम व फूड लायसन्स काढा." },
+                sub: { en: "Complete new registration and renewal support for shops, hotels, catering, bakeries, dhabas & MSMEs.", mr: "दुकान, हॉटेल, कॅटरिंग, बेकरी, ढाबा व लघु उद्योगांसाठी नवीन नोंदणी व नूतनीकरण सेवा." },
+                cta: { en: "Business Licenses", mr: "व्यवसाय परवाने पहा" },
+                href: "#services?cat=business"
+            },
+            {
+                tag: { en: "Farmer & Revenue Records", mr: "शेतकरी व महसूल सेवा" },
+                title: { en: "Digitally Signed 7/12, 8A Extract & AgriStack Kisan Card.", mr: "डिजिटल स्वाक्षरीयुक्त ७/१२, ८अ उतारा व AgriStack किसान कार्ड." },
+                sub: { en: "Legally valid digitally signed land extracts and unified Digital Farmer ID registration for all agricultural schemes.", mr: "सही-शिक्क्याशिवाय वैध डिजिटल ७/१२ उतारा व शेतकऱ्यांची डिजिटल ओळख त्वरित मिळवा." },
+                cta: { en: "Farmer & Land Services", mr: "शेतकरी सेवा पहा" },
+                href: "#services?cat=farmer"
+            },
+            {
+                tag: { en: "Recruitment 2026 & Education Loans", mr: "नोकरभरती २०२६ व शैक्षणिक कर्ज" },
+                title: { en: "CID Maharashtra Recruitment 2026 (16 Posts) & PM Vidyalakshmi Loan.", mr: "CID महाराष्ट्र भरती २०२६ (१६ पदे) व पीएम विद्यालक्ष्मी कर्ज." },
+                sub: { en: "Assistant State Examiner of Documents (Last Date: 11 March 2026) & 40+ banks education loan applications.", mr: "सहायक शासकीय दस्तऐवज परीक्षक (अंतिम दिनांक: ११ मार्च २०२६) व ४०+ बँका कर्ज अर्ज." },
+                cta: { en: "View Recruitment Details", mr: "भरती तपशील पहा" },
+                href: "#recruitment"
+            }
+        ];
+
+        const marqueeItems = {
+            en: [
+                { text: "Food License (FSSAI) New Registration & Renewal/Update", href: "#service/food-license" },
+                { text: "Shop Act License & Udyam (MSME) Online Registration", href: "#service/shop-act" },
+                { text: "Digitally Signed 7/12 & 8A Land Extract Available Instantly", href: "#service/digital-712" },
+                { text: "Income, Caste, Non-Creamy Layer & Domicile Certificates", href: "#services?cat=govt" },
+                { text: "AgriStack Kisan Card Registration Open — Digital Farmer ID", href: "#service/kisan-card" },
+                { text: "CID Recruitment 2026 (16 Posts) — Last Date: 11 March 2026", href: "#recruitment" },
+                { text: "PM Vidyalakshmi Education Loan (40+ Banks) Online Form", href: "#service/vidya-lakshmi" }
+            ],
+            mr: [
+                { text: "फूड लायसन्स (FSSAI) नवीन नोंदणी व नूतनीकरण/अपडेट", href: "#service/food-license" },
+                { text: "शॉप ॲक्ट लायसन्स व उद्यम (MSME) ऑनलाईन नोंदणी", href: "#service/shop-act" },
+                { text: "डिजिटल स्वाक्षरीयुक्त ७/१२ व ८अ उतारा त्वरित काढून मिळेल", href: "#service/digital-712" },
+                { text: "उत्पन्न, जात, नॉन क्रिमीलेयर व अधिवास प्रमाणपत्र सेवा", href: "#services?cat=govt" },
+                { text: "AgriStack किसान कार्ड नोंदणी सुरू — शेतकऱ्यांची डिजिटल ओळख", href: "#service/kisan-card" },
+                { text: "CID भरती २०२६ (१६ पदे) — अंतिम दिनांक: ११ मार्च २०२६", href: "#recruitment" },
+                { text: "पीएम विद्यालक्ष्मी शैक्षणिक कर्ज (४०+ बँका) ऑनलाईन अर्ज", href: "#service/vidya-lakshmi" }
+            ]
+        };
+
+        // ==================== 4. ALL 20 SERVICES DATA (BILINGUAL EN & MR) ====================
+        const servicesData = [
+            {
+                id: "food-license", cat: "business", icon: "store", tag: { en: "FSSAI Registration", mr: "FSSAI नोंदणी" },
+                title: { en: "Food License (FSSAI — New & Renewal/Update)", mr: "फूड लायसन्स (FSSAI — नवीन व अपडेट)" },
+                desc: { en: "Mandatory for tea sellers, hotels, catering, bakeries, dhabas, sweet homes, dairy & food transporters.", mr: "चहा विक्रेते, हॉटेल, कॅटरिंग, बेकरी, ढाबा, स्वीट होम्स व अन्न व्यावसायिकांसाठी आवश्यक." },
+                keywords: "food fssai license tea hotel catering bakery dhaba sweet dairy panipuri fast food juice फूड लायसन्स",
+                info: {
+                    en: "Needed for: Tea sellers, hotels, catering, bakeries, dhabas, sweet homes, dairy, cold drinks, panipuri-bhel, fast food, fruit/veg juice sellers, and food transporters.",
+                    mr: "कोणासाठी आवश्यक: चहा विक्रेता, हॉटेल, कॅटरिंग, बेकरी, ढाबा, स्वीट होम्स, दुग्ध व्यावसायिक, शीतपेय, पाणीपुरी-भेळ, फास्ट-फूड, भाजी-फळाचे ज्यूस विक्रेता व अन्न वाहतूकदार."
+                },
+                groups: [{
+                    label: { en: "Required Documents", mr: "आवश्यक कागदपत्रे" },
+                    items: {
+                        en: ["Mobile Number (must carry phone for OTP)", "Active Email ID", "Business Name", "Passport Size Photo", "Shop Act or Electricity Bill (any 1)", "Aadhaar Card or PAN Card (any 1)"],
+                        mr: ["मोबाईल क्रमांक (OTP साठी मोबाईल सोबत असणे आवश्यक)", "अ‍ॅक्टिव्ह ई-मेल आयडी", "व्यवसायाचे नाव", "पासपोर्ट साईज छायाचित्र", "शॉप ॲक्ट किंवा वीज बील (कोणतेही १)", "आधार कार्ड किंवा पॅन कार्ड (कोणतेही १)"]
+                    }
+                }]
+            },
+            {
+                id: "udyam", cat: "business", icon: "briefcase", tag: { en: "MSME Service", mr: "MSME सेवा" },
+                title: { en: "Udyam Registration (New & Old Udyog Aadhaar Update)", mr: "उद्यम नोंदणी (नवीन व जुने उद्योग आधार अपडेट)" },
+                desc: { en: "Official MSME Udyam registration and old Udyog Aadhaar update for businesses.", mr: "लघु व मध्यम उद्योगांसाठी नवीन उद्यम नोंदणी व जुने उद्योग आधार अपडेट." },
+                keywords: "udyam msme udyog aadhar business registration उद्यम उद्योग आधार",
+                info: { en: "New Udyam Registration & Old Udyog Aadhaar Update available online.", mr: "जुने उद्योग आधार अपडेट व नवीन उद्यम नोंदणी करून मिळेल." },
+                groups: [{
+                    label: { en: "Required Documents", mr: "आवश्यक कागदपत्रे" },
+                    items: {
+                        en: ["Aadhaar Card Xerox", "PAN Card Xerox", "Bank Passbook Xerox", "Email ID", "Mobile Number", "GST Number (if applicable)", "Other mandatory business details"],
+                        mr: ["आधार कार्ड झेरॉक्स", "पॅन कार्ड झेरॉक्स", "बँक पासबुक झेरॉक्स", "ई-मेल आयडी", "मोबाईल क्रमांक", "जीएसटी क्रमांक (असल्यास)", "इतर अनिवार्य व्यवसायाचे तपशील"]
+                    }
+                }]
+            },
+            {
+                id: "shop-act", cat: "business", icon: "store", tag: { en: "Online License", mr: "ऑनलाईन परवाना" },
+                title: { en: "Shop Act License (Online Registration & Renewal)", mr: "शॉप ॲक्ट लायसन्स (ऑनलाईन नोंदणी व नूतनीकरण)" },
+                desc: { en: "Shop & Establishment, Contract Labour, Principal Employer & Factory registration/renewal.", mr: "दुकान, आस्थापना, कंत्राट कामगार व कारखाना नोंदणी व नूतनीकरण." },
+                keywords: "shop act gumasta license factory contract labour dukan शॉप ॲक्ट दुकान",
+                info: { en: "Services: Shop & Establishment online registration/renewal, Contract Labour & Principal Employer registration/renewal, Factory registration/renewal.", mr: "सेवा: दुकान व आस्थापना नोंदणी/नूतनीकरण, कंत्राट कामगार व मुख्य मालक नोंदणी/नूतनीकरण, कारखाना नोंदणी/नूतनीकरण." },
+                groups: [{
+                    label: { en: "Required Documents", mr: "आवश्यक कागदपत्रे" },
+                    items: {
+                        en: ["Aadhaar Card Xerox", "PAN Card Xerox", "Shop / Business Name", "Shop Photo with Banner (4×6 size)", "Passport Size Photo & Signature", "Mobile Number", "Email ID"],
+                        mr: ["आधार कार्ड झेरॉक्स", "पॅन कार्ड झेरॉक्स", "दुकानाचे / व्यवसायाचे नाव", "दुकानाचा फोटो बॅनर सह (4×6 साईज)", "पासपोर्ट साईज छायाचित्र व सही", "मोबाईल नंबर", "ई-मेल आयडी"]
+                    }
+                }]
+            },
+            {
+                id: "income-cert", cat: "govt", icon: "file", tag: { en: "Revenue Certificate", mr: "महसूल दाखला" },
+                title: { en: "Income Certificate", mr: "उत्पन्न प्रमाणपत्र" },
+                desc: { en: "Official Tahsildar Income Certificate for scholarships, admissions & govt schemes.", mr: "शिष्यवृत्ती, शैक्षणिक प्रवेश व शासकीय योजनांसाठी तहसीलदार उत्पन्न दाखला." },
+                keywords: "income certificate utpanna dakhla talathi form 16 उत्पन्न प्रमाणपत्र",
+                info: { en: "", mr: "" },
+                groups: [{
+                    label: { en: "Required Documents", mr: "आवश्यक कागदपत्रे" },
+                    items: {
+                        en: ["Talathi Income Report", "7/12 & 8A Extract (if agriculture)", "Form No. 16 (if salaried)", "Bank Passbook Xerox (if pensioner)", "Ration Card Xerox", "Aadhaar Card Xerox", "Passport Size Photo"],
+                        mr: ["तलाठी उत्पन्न अहवाल", "शेती असल्यास ७/१२ व ८अ उतारा", "नोकरी असल्यास फॉर्म नं. १६", "पेन्शन असल्यास बँक पासबुक झेरॉक्स", "रेशन कार्ड झेरॉक्स", "आधार कार्ड झेरॉक्स", "पासपोर्ट साईज फोटो"]
+                    }
+                }]
+            },
+            {
+                id: "caste-state", cat: "govt", icon: "shield", tag: { en: "State Govt", mr: "राज्य सरकार" },
+                title: { en: "State Caste Certificate", mr: "जातीचा दाखला (राज्य सरकार)" },
+                desc: { en: "Maharashtra State Govt Caste Certificate for OBC, NT & SC/ST categories.", mr: "OBC, NT, SC/ST प्रवर्गासाठी महाराष्ट्र राज्य सरकार जातीचा दाखला." },
+                keywords: "caste certificate state obc nt sc st jati जातीचा दाखला",
+                info: { en: "Ancestral caste proof cutoff years: OBC — before 1967 | NT — before 1961 | SC/ST — before 1950.", mr: "जातीबाबत पुरावा वर्ष मर्यादा: OBC — १९६७ पूर्वीचा | NT — १९६१ पूर्वीचा | SC/ST — १९५० पूर्वीचा." },
+                groups: [{
+                    label: { en: "Required Documents", mr: "आवश्यक कागदपत्रे" },
+                    items: {
+                        en: ["Self School Leaving / Birth Certificate", "Father's School Leaving / Birth Certificate", "Grandfather's / Great-Grandfather's School/Birth/Caste Proof (OBC: <1967, NT: <1961, SC/ST: <1950)", "Aadhaar Card / Domicile Certificate", "Ration Card Xerox", "Passport Size Photo", "Affidavit / Self-Declaration"],
+                        mr: ["स्वतःचा शाळेचा दाखला / जन्म दाखला", "वडिलांचा शाळेचा दाखला / जन्म दाखला", "आजोबांचा / पंजोबांचा शाळेचा / जन्माचा / जातीबाबत पुरावा (OBC: १९६७, NT: १९६१, SC/ST: १९५० पूर्वीचा)", "आधार कार्ड / रहिवासी दाखला", "रेशन कार्ड झेरॉक्स", "पासपोर्ट साईज फोटो", "प्रतिज्ञापत्र / स्वघोषणापत्र"]
+                    }
+                }]
+            },
+            {
+                id: "caste-central", cat: "govt", icon: "shield", tag: { en: "Central Govt", mr: "केंद्र सरकार" },
+                title: { en: "Central Caste Certificate", mr: "केंद्र सरकार जातीचे प्रमाणपत्र" },
+                desc: { en: "Central Government Caste Certificate for central jobs & educational admissions.", mr: "केंद्र सरकारच्या नोकऱ्या व प्रवेशासाठी केंद्रीय जातीचे प्रमाणपत्र." },
+                keywords: "central caste certificate kendra sarkar केंद्र सरकार जातीचे प्रमाणपत्र",
+                info: { en: "", mr: "" },
+                groups: [{
+                    label: { en: "Required Documents", mr: "आवश्यक कागदपत्रे" },
+                    items: {
+                        en: ["Self School Leaving / Birth Certificate", "Self State Caste Certificate", "Father's School Leaving / Birth Certificate", "Grandfather's / Great-Grandfather's School/Birth Certificate", "Tahsildar's 3-Year Income Certificate", "Aadhaar Card / Domicile Certificate", "Ration Card Xerox", "Passport Size Photo", "Affidavit / Self-Declaration"],
+                        mr: ["स्वतःचा शाळेचा / जन्म दाखला", "स्वतःचा राज्य सरकार जातीचा दाखला", "वडिलांचा शाळेचा / जन्म दाखला", "आजोबांचा / पंजोबांचा शाळेचा / जन्म दाखला", "तहसीलदार यांचा ३ वर्षाचा उत्पन्न दाखला", "आधार कार्ड / रहिवासी दाखला", "रेशन कार्ड झेरॉक्स", "पासपोर्ट साईज फोटो", "प्रतिज्ञापत्र / स्वघोषणापत्र"]
+                    }
+                }]
+            },
+            {
+                id: "non-creamy-layer", cat: "govt", icon: "file", tag: { en: "NCL Certificate", mr: "NCL दाखला" },
+                title: { en: "Non-Creamy Layer Certificate", mr: "नॉन क्रिमीलेयर प्रमाणपत्र" },
+                desc: { en: "Non-Creamy Layer (NCL) Certificate for reservation, jobs & scholarships.", mr: "आरक्षण, नोकरी व शिष्यवृत्तीसाठी आवश्यक नॉन क्रिमीलेयर प्रमाणपत्र." },
+                keywords: "non creamy layer ncl certificate नॉन क्रिमीलेयर",
+                info: { en: "", mr: "" },
+                groups: [{
+                    label: { en: "Required Documents", mr: "आवश्यक कागदपत्रे" },
+                    items: {
+                        en: ["Self School Leaving Certificate", "Self Caste Certificate", "Father's School Leaving Certificate", "Grandfather's School Leaving Certificate / Caste Proof", "Tahsildar's 3-Year Income Certificate", "Aadhaar Card / Ration Card / Residence Proof", "Passport Size Photo", "Affidavit / Self-Declaration"],
+                        mr: ["स्वतःचा शाळेचा दाखला", "स्वतःचा जातीचा दाखला", "वडिलांचा शाळेचा दाखला", "आजोबांचा शाळेचा दाखला / जातीबाबत पुरावा", "तहसीलदार यांचा ३ वर्षाचा उत्पन्न दाखला", "आधार कार्ड / रेशन कार्ड / रहिवास पुरावा", "पासपोर्ट साईज छायाचित्र", "प्रतिज्ञापत्र / स्वघोषणापत्र"]
+                    }
+                }]
+            },
+            {
+                id: "domicile", cat: "govt", icon: "file", tag: { en: "Domicile", mr: "अधिवास" },
+                title: { en: "Age, Nationality & Domicile Certificate", mr: "वय, राष्ट्रीयत्व आणि अधिवास प्रमाणपत्र" },
+                desc: { en: "Official Age, Nationality & Maharashtra Domicile Certificate.", mr: "महाराष्ट्र राज्याचा रहिवास, वय व राष्ट्रीयत्व प्रमाणपत्र." },
+                keywords: "age nationality domicile certificate adhivas वय राष्ट्रीयत्व अधिवास",
+                info: { en: "", mr: "" },
+                groups: [{
+                    label: { en: "Required Documents", mr: "आवश्यक कागदपत्रे" },
+                    items: {
+                        en: ["Self School Leaving Certificate / Bonafide Certificate", "Aadhaar Card Xerox", "Self-Declaration", "Ration Card Xerox", "Passport Size Photo", "Voter ID Card Xerox (if available)", "Residence Certificate (if available)"],
+                        mr: ["स्वतःचा शाळा सोडल्याचा दाखला / बोनाफाईड प्रमाणपत्र", "आधार कार्ड झेरॉक्स", "स्वघोषणापत्र", "रेशन कार्ड झेरॉक्स", "पासपोर्ट साईज फोटो", "मतदान कार्ड झेरॉक्स (असल्यास)", "रहिवास प्रमाणपत्र (असल्यास)"]
+                    }
+                }]
+            },
+            {
+                id: "senior-citizen", cat: "govt", icon: "user", tag: { en: "Senior Citizen", mr: "जेष्ठ नागरिक" },
+                title: { en: "Senior Citizen Certificate", mr: "जेष्ठ नागरिक प्रमाणपत्र" },
+                desc: { en: "Official Senior Citizen Certificate for travel & government concessions.", mr: "जेष्ठ नागरिकांना प्रवास व शासकीय सवलतींसाठी आवश्यक प्रमाणपत्र." },
+                keywords: "senior citizen certificate jeshtha nagarik जेष्ठ नागरिक",
+                info: { en: "", mr: "" },
+                groups: [
+                    { label: { en: "Identity Proof (Any 1)", mr: "ओळखीचा पुरावा (कोणताही १)" }, items: { en: ["Aadhaar Card, PAN Card, Voter ID, or NREGA Card"], mr: ["आधार कार्ड, पॅन कार्ड, मतदान कार्ड किंवा नरेगा कार्ड"] } },
+                    { label: { en: "Address Proof (Any 1)", mr: "पत्त्याचा पुरावा (कोणताही १)" }, items: { en: ["Ration Card, Rent Receipt, Electricity Bill, Phone Bill, Water Bill, 7/12, 8A, Driving License, Property Tax Receipt, or Passport"], mr: ["रेशन कार्ड, भाडे पावती, वीज बील, फोन बील, पाणी पट्टी, ७/१२, ८अ, वाहन परवाना, मालमत्ता कर पावती किंवा पारपत्र"] } },
+                    { label: { en: "Age Proof (Any 1)", mr: "वयाबाबत पुरावा (कोणताही १)" }, items: { en: ["Birth Certificate, School Leaving Certificate, Bonafide, Service Book, or School Admission Extract"], mr: ["जन्म दाखला, शाळा सोडल्याचा दाखला, बोनाफाईड, सेवा पुस्तिका किंवा शाळा प्रवेश उतारा"] } },
+                    { label: { en: "Residence Proof", mr: "रहिवास पुरावा" }, items: { en: ["Gramsevak or Bill Collector Residence Certificate"], mr: ["ग्रामसेवक किंवा बील कलेक्टर यांचा रहिवासी दाखला"] } }
+                ]
+            },
+            {
+                id: "solvency", cat: "govt", icon: "file", tag: { en: "Solvency", mr: "पत दाखला" },
+                title: { en: "Solvency Certificate", mr: "पत दाखला (Solvency Certificate)" },
+                desc: { en: "Official financial Solvency Certificate for tenders, sureties & legal purposes.", mr: "आर्थिक पत सिद्ध करण्यासाठी अधिकृत सॉल्व्हन्सी प्रमाणपत्र." },
+                keywords: "solvency pat dakhla पत दाखला सॉल्व्हन्सी",
+                info: { en: "", mr: "" },
+                groups: [{
+                    label: { en: "Required Documents", mr: "आवश्यक कागदपत्रे" },
+                    items: {
+                        en: ["Aadhaar Card", "Voter ID Card", "Ration Card", "7/12 Extract", "8A Extract", "Passport Size Photo", "Property Tax Receipt", "Affidavit / Self-Declaration", "Talathi / Circle Officer Verification Report"],
+                        mr: ["आधार कार्ड", "मतदाता ओळखपत्र", "शिधापत्रिका (रेशन कार्ड)", "सात बारा (७/१२) उतारा", "आठ अ (८अ) उतारा", "पासपोर्ट साईज फोटो", "मालमत्ता कर पावती", "प्रतिज्ञापत्र / स्वघोषणापत्र", "तलाठी / मंडळ अधिकारी यांचा सत्यापन रिपोर्ट"]
+                    }
+                }]
+            },
+            {
+                id: "marriage-reg", cat: "govt", icon: "heart", tag: { en: "Marriage Reg", mr: "विवाह नोंदणी" },
+                title: { en: "Marriage Registration Certificate", mr: "विवाह नोंदणी प्रमाणपत्र" },
+                desc: { en: "Legal Marriage Registration & official Marriage Certificate service.", mr: "कायदेशीर विवाह नोंदणी व मॅरेज सर्टिफिकेटसाठी संपूर्ण सेवा." },
+                keywords: "marriage registration vivah nondani wedding विवाह नोंदणी लग्न",
+                info: { en: "", mr: "" },
+                groups: [
+                    { label: { en: "Bride & Groom Identity Proof", mr: "वधू व वराचा ओळखीचा पुरावा" }, items: { en: ["Aadhaar Card, Voter ID, Driving License, etc."], mr: ["आधार कार्ड, मतदान कार्ड, ड्रायव्हिंग लायसन्स, इ."] } },
+                    { label: { en: "Age Proof", mr: "वयाचा पुरावा" }, items: { en: ["Birth Certificate / School Leaving Certificate"], mr: ["जन्म प्रमाणपत्र / शाळा सोडल्याचा दाखला"] } },
+                    { label: { en: "Address Proof", mr: "पत्ता पुरावा" }, items: { en: ["Ration Card, Passport, Telephone / Electricity Bill"], mr: ["रेशन कार्ड, पासपोर्ट, टेलिफोन / वीज बील"] } },
+                    {
+                        label: { en: "Marriage & Witness Documents", mr: "विवाह व साक्षीदार कागदपत्रे" },
+                        items: {
+                            en: ["Wedding Invitation Card & ₹100 Stamp Paper Affidavit", "5 Passport Size Photos each of Bride & Groom", "3 Witnesses' Aadhaar Cards & 2 Passport Size Photos each", "Wedding Ceremony Photo (4×6 size)"],
+                            mr: ["लग्न पत्रिका व ₹ १०० च्या स्टॅम्प पेपरवर शपथपत्र", "वधू आणि वराचे प्रत्येकी ५-५ पासपोर्ट साईज छायाचित्र", "तीन साक्षीदार यांचे आधार कार्ड व प्रत्येकी २-२ पासपोर्ट फोटो", "लग्नाचे 4×6 आकाराचे छायाचित्र"]
+                        }
+                    }
+                ]
+            },
+            {
+                id: "gazette", cat: "govt", icon: "file", tag: { en: "Govt Gazette", mr: "राजपत्र" },
+                title: { en: "Maharashtra Gazette (Name, Age & Religion Change)", mr: "महाराष्ट्र शासन राजपत्र (नाव, वय व धर्म बदल)" },
+                desc: { en: "Official Maharashtra Government Gazette publication for Name, Age & Religion Change.", mr: "नाव, वय व धर्म बदलण्यासाठी अधिकृत महाराष्ट्र शासन राजपत्र." },
+                keywords: "gazette rajpatra name change age religion राजपत्र गॅझेट नाव बदल",
+                info: { en: "Official Maharashtra Government Gazette Part II for Name, Age & Religion Change.", mr: "महाराष्ट्र शासन राजपत्र भाग दोन — नाव, वय व धर्म बदलण्याच्या जाहिरातीसाठी." },
+                groups: [
+                    { label: { en: "Identity Proof (Min 1)", mr: "ओळखीचा पुरावा (किमान १)" }, items: { en: ["Passport, PAN Card, Aadhaar Card, Voter ID, Driving License"], mr: ["पारपत्र, पॅन कार्ड, आधार कार्ड, मतदार ओळखपत्र, वाहनचालक अनुज्ञप्ती"] } },
+                    { label: { en: "Address Proof (Min 1)", mr: "पत्त्याचा पुरावा (किमान १)" }, items: { en: ["Electricity Bill, Aadhaar Card, Ration Card"], mr: ["वीज देयक, आधार कार्ड, शिधापत्रिका"] } },
+                    { label: { en: "Age Proof (Min 1)", mr: "वयाचा पुरावा (किमान १)" }, items: { en: ["Birth Certificate"], mr: ["जन्माचा दाखला"] } },
+                    { label: { en: "Legal Document", mr: "कायदेशीर दस्तऐवज" }, items: { en: ["Affidavit (if parent's name is changed)"], mr: ["प्रतिज्ञापत्र (पालकांच्या नावात बदल असल्यास)"] } }
+                ]
+            },
+            {
+                id: "farmer-cert", cat: "farmer", icon: "sprout", tag: { en: "Revenue Certificate", mr: "महसूल दाखला" },
+                title: { en: "Farmer Certificate", mr: "शेतकरी दाखला" },
+                desc: { en: "Official Revenue Department Farmer Status Certificate.", mr: "शेतकरी असल्याचे सिद्ध करणारे अधिकृत महसूल प्रमाणपत्र." },
+                keywords: "farmer certificate shetkari dakhla शेतकरी दाखला",
+                info: { en: "", mr: "" },
+                groups: [{
+                    label: { en: "Required Documents", mr: "आवश्यक कागदपत्रे" },
+                    items: {
+                        en: ["Talathi Report of being a Farmer", "7/12 & Account Extract (Khate Utara)", "Affidavit on ₹100 Stamp Paper (with Tahsildar signature & stamp)", "Aadhaar Card Xerox", "Ration Card Xerox", "Passport Size Photo", "Self-Declaration"],
+                        mr: ["शेतकरी असल्याचा तलाठी अहवाल", "७/१२ व खाते उतारा (८अ)", "₹ १०० च्या स्टॅम्प पेपरवर प्रतिज्ञापत्र (तहसीलदार सही-शिक्क्यासह)", "आधार कार्ड झेरॉक्स", "रेशन कार्ड झेरॉक्स", "पासपोर्ट साईज फोटो", "स्वघोषणापत्र"]
+                    }
+                }]
+            },
+            {
+                id: "small-landholder", cat: "farmer", icon: "sprout", tag: { en: "Farmer Certificate", mr: "शेतकरी सेवा" },
+                title: { en: "Small Landholder Certificate", mr: "अल्प भूधारक दाखला" },
+                desc: { en: "Small Landholder Certificate for agricultural subsidies & govt schemes.", mr: "अल्प भूधारक शेतकऱ्यांसाठी शासकीय अनुदान व योजनांचा दाखला." },
+                keywords: "small landholder alpa bhudharak dakhla अल्प भूधारक",
+                info: { en: "", mr: "" },
+                groups: [
+                    { label: { en: "Identity Proof (Min 1)", mr: "ओळखीचा पुरावा (किमान १)" }, items: { en: ["Passport, PAN, Aadhaar, Voter ID, Photo, Semi-Govt ID, RSBY Card, MGNREGA Job Card, Driving License"], mr: ["पारपत्र, पॅन, आधार, मतदार ओळखपत्र, फोटो, निमशासकीय ओळखपत्र, RSBY कार्ड, मनरेगा जॉब कार्ड, वाहनचालक अनुज्ञप्ती"] } },
+                    { label: { en: "Address Proof (Min 1)", mr: "पत्त्याचा पुरावा (किमान १)" }, items: { en: ["Passport, Electricity Bill, Rent Receipt, Ration Card, Telephone Bill, Water Bill, Property Tax Receipt, Voter List Extract, Driving License, Property Reg Extract, 7/12 & 8A"], mr: ["पारपत्र, वीज देयक, भाडेपावती, शिधापत्रिका, दूरध्वनी देयक, पाणीपट्टी, मालमत्ता कर पावती, मतदार यादी उतारा, वाहनचालक अनुज्ञप्ती, मालमत्ता नोंदणी उतारा, ७/१२ व ८अ"] } },
+                    { label: { en: "Mandatory Revenue Docs", mr: "अनिवार्य महसूल दस्तऐवज" }, items: { en: ["Talathi Report", "Self-Declaration", "Relevant Land's 7/12 & 8A Extract"], mr: ["तलाठ्याचा अहवाल", "स्वघोषणापत्र", "संबंधित जमिनीचा ७/१२ आणि ८अ उतारा"] } }
+                ]
+            },
+            {
+                id: "digital-712", cat: "farmer", icon: "file", tag: { en: "Digitally Signed", mr: "डिजिटल स्वाक्षरी" },
+                title: { en: "Digital 7/12 & 8A Extract", mr: "डिजिटल सात बारा (७/१२) व ८अ उतारा" },
+                desc: { en: "Maharashtra Revenue Dept digitally signed 7/12 & 8A extract — valid without stamp.", mr: "महाराष्ट्र शासन महसूल विभागाचा डिजिटल स्वाक्षरीयुक्त ७/१२ व ८अ उतारा." },
+                keywords: "digital 7/12 8a satbara utara mahabhulekh डिजिटल सातबारा उतारा",
+                info: { en: "Maharashtra Revenue Dept digitally signed 7/12 & 8A extract — legally valid everywhere without any separate physical stamp or signature.", mr: "७/१२ अभिलेख डिजिटल स्वाक्षरीत असल्यामुळे त्यावर कोणत्याही वेगळ्या सही-शिक्क्याची आवश्यकता नाही." },
+                groups: [{
+                    label: { en: "Required Info", mr: "आवश्यक माहिती" },
+                    items: {
+                        en: ["District, Taluka & Village Name", "Survey / Gat Number or Account Holder Name", "Mobile Number"],
+                        mr: ["जिल्हा, तालुका व गावाचे नाव", "सर्व्हे / गट क्रमांक किंवा खातेदाराचे नाव", "मोबाईल क्रमांक"]
+                    }
+                }]
+            },
+            {
+                id: "kisan-card", cat: "farmer", icon: "sprout", tag: { en: "Digital Farmer ID", mr: "डिजिटल ओळख" },
+                title: { en: "AgriStack Kisan Card", mr: "AgriStack किसान कार्ड" },
+                desc: { en: "Unified Farmer Digital ID for all agricultural schemes, loans & agreements.", mr: "शेतकऱ्यांची डिजिटल ओळख व सर्व कृषी योजनांसाठी एकच कार्ड." },
+                keywords: "agristack kisan card farmer id shetkari किसान कार्ड एग्रीस्टॅक",
+                info: {
+                    en: "Benefits: Unified farmer data repository, easier application for all agri schemes, useful for future loans & agreements, no need to carry physical documents, and creates a Digital Farmer Identity.",
+                    mr: "प्रमुख फायदे: शेतकऱ्यांची सर्व माहिती एकत्रित जमा होते, शेती योजनांचे अर्ज करणे सोपे होते, भविष्यातील कर्ज व करारांसाठी उपयुक्त, कागदपत्रे सोबत ठेवण्याची गरज नाही व डिजिटल ओळख निर्माण होते."
+                },
+                groups: [{
+                    label: { en: "Required Documents", mr: "आवश्यक कागदपत्रे" },
+                    items: {
+                        en: ["7/12 & 8A Extract", "Bank Passbook", "Crop Sowing Record (Pik Pera)", "Aadhaar Card", "Ration Card", "Aadhaar-linked Mobile Number"],
+                        mr: ["७/१२ व ८अ उतारा", "बँक पासबुक", "पिक पेरा", "आधार कार्ड", "रेशन कार्ड", "आधार लिंक मोबाईल क्रमांक"]
+                    }
+                }]
+            },
+            {
+                id: "shravan-bal", cat: "welfare", icon: "heart", tag: { en: "Pension Scheme", mr: "पेन्शन योजना" },
+                title: { en: "Shravan Bal Yojana", mr: "श्रावण बाळ योजना" },
+                desc: { en: "Monthly financial pension assistance for eligible citizens aged 65 years & above.", mr: "६५ वर्षांवरील पात्र नागरिकांसाठी मासिक आर्थिक सहाय्य योजना." },
+                keywords: "shravan bal yojana senior pension श्रावण बाळ योजना",
+                info: { en: "Eligibility: Age 65 years & above (Men/Women), Annual family income within ₹21,000/-.", mr: "पात्रता: वय ६५ वर्षे व त्यावरील स्त्री/पुरुष, वार्षिक कौटुंबिक उत्पन्न ₹ २१,०००/- च्या आत." },
+                groups: [{
+                    label: { en: "Required Documents", mr: "आवश्यक कागदपत्रे" },
+                    items: {
+                        en: ["Prescribed Application Form", "Age Proof (School Leaving, Birth Certificate, or Voter List proof)", "Tahsildar's Income Certificate (below ₹21,000/-)", "Residence Self-Declaration", "Aadhaar Card Xerox", "Ration Card Xerox", "Affidavit confirming no regular monthly pension from other govt schemes"],
+                        mr: ["विहित नमुन्यातील अर्ज", "वयाचा पुरावा (शाळा सोडल्याचा दाखला / जन्म दाखला / मतदान यादीतील पुरावा)", "तहसीलदार यांचा ₹ २१,०००/- च्या आतील उत्पन्न दाखला", "रहिवासी स्वयं घोषणापत्र", "आधार कार्ड झेरॉक्स", "रेशन कार्ड झेरॉक्स", "शासनाच्या अन्य कोणत्याही योजनेखाली नियमित मासिक पेन्शन घेत नसल्याचे प्रतिज्ञापत्र"]
+                    }
+                }]
+            },
+            {
+                id: "sanjay-gandhi", cat: "welfare", icon: "heart", tag: { en: "Welfare Scheme", mr: "कल्याणकारी योजना" },
+                title: { en: "Sanjay Gandhi Niradhar Yojana", mr: "संजय गांधी निराधार योजना" },
+                desc: { en: "Maharashtra State financial aid scheme for destitute, widow & separated beneficiaries.", mr: "निराधार व विधवा महिलांसाठी महाराष्ट्र शासन अर्थसहाय्य योजना." },
+                keywords: "sanjay gandhi niradhar yojana pension संजय गांधी निराधार योजना",
+                info: { en: "", mr: "" },
+                groups: [{
+                    label: { en: "Required Documents", mr: "आवश्यक कागदपत्रे" },
+                    items: {
+                        en: ["Husband's Death Certificate / Divorce Proof / Certificate from Police Patil, Grampanchayat Secretary, or Talathi for separated women", "Applicant's Age Proof", "Income Certificate", "Residence Certificate", "Children's Age Proofs", "Aadhaar Card / Voter ID Card", "Ration Card Xerox"],
+                        mr: ["पतीचा मृत्यू दाखला / घटस्फोट पुरावा / पतीपासून वेगळे राहत असल्याबाबत पोलीस पाटील, ग्रामपंचायत सचिव किंवा तलाठी यांचे प्रमाणपत्र", "अर्जदाराचा वयाचा पुरावा", "उत्पन्नाचा दाखला", "रहिवासी प्रमाणपत्र", "मुलांच्या वयाचे पुरावे", "आधार कार्ड / मतदान कार्ड", "रेशन कार्ड झेरॉक्स"]
+                    }
+                }]
+            },
+            {
+                id: "vidya-lakshmi", cat: "welfare", icon: "grad", tag: { en: "40+ Banks Loan", mr: "४०+ बँका कर्ज" },
+                title: { en: "PM Vidyalakshmi Yojana (Education Loan)", mr: "प्रधानमंत्री विद्यालक्ष्मी योजना (शैक्षणिक कर्ज)" },
+                desc: { en: "Single online application portal for educational loans across 40+ banks.", mr: "४०+ बँकांच्या विविध शैक्षणिक कर्ज योजनांसाठी ऑनलाईन अर्ज सुविधा." },
+                keywords: "pm vidyalakshmi education loan 40 banks student विद्यालक्ष्मी शैक्षणिक कर्ज",
+                info: { en: "Apply online for educational loans across 40+ banks through one unified portal.", mr: "४०+ बँकांच्या शैक्षणिक कर्ज योजनांसाठी एकाच पोर्टलवर ऑनलाईन अर्ज भरून मिळेल." },
+                groups: [{
+                    label: { en: "Required Documents", mr: "आवश्यक कागदपत्रे" },
+                    items: {
+                        en: ["Proof of Admission", "Course Fee / Expense Schedule", "IT Return (optional)", "Previous Year Marksheet", "Bank Passbook", "Recent Salary Slip & Form 16", "Land Record 7/12 & 8A (optional)", "Aadhaar & PAN Card", "Passport Size Photo", "Other Supporting Documents"],
+                        mr: ["प्रवेश घेतल्याचा पुरावा", "कोर्ससाठी लागणाऱ्या खर्चाचे पत्रक", "आयटी रिटर्न (पर्यायी)", "मागील वर्षाची गुणपत्रिका", "बँक पासबुक", "अलीकडील पगार प्रमाणपत्र व फॉर्म १६", "जमिनीची नोंद ७/१२ व ८अ (पर्यायी)", "आधार कार्ड व पॅन कार्ड", "पासपोर्ट साईज फोटो", "इतर पूरक कागदपत्रे"]
+                    }
+                }]
+            },
+            {
+                id: "digital-cyber-seva", cat: "welfare", icon: "laptop", tag: { en: "Aaple Sarkar & CSC", mr: "आपले सरकार व CSC" },
+                title: { en: "Digital, PAN, Aadhaar & Cyber Seva", mr: "डिजिटल, पॅन, आधार व सायबर सेवा" },
+                desc: { en: "All Aaple Sarkar services, CSC Digital Seva, PAN New/Correction, Aadhaar, Forms & Xerox.", mr: "सर्व आपले सरकार सेवा, सीएससी, पॅन कार्ड, आधार मदत, शैक्षणिक अर्ज व झेरॉक्स." },
+                keywords: "digital pan aadhaar cyber seva csc xerox printing scholarship form पॅन आधार झेरॉक्स सायबर",
+                info: { en: "Includes all Aaple Sarkar services, Digital Seva (CSC), PAN Card New/Correction, Aadhaar Assistance, Educational & Scholarship Forms, Government Scheme Forms, Printing & Xerox Services.", mr: "यामध्ये सर्व आपले सरकार सेवा, डिजिटल सेवा (CSC), नवीन पॅन कार्ड / दुरुस्ती, आधार मदत, शैक्षणिक व शिष्यवृत्ती अर्ज, शासकीय योजना अर्ज, प्रिंटिंग व झेरॉक्स सेवांचा समावेश आहे." },
+                groups: [{
+                    label: { en: "Required Documents", mr: "आवश्यक कागदपत्रे" },
+                    items: {
+                        en: ["Aadhaar Card", "Passport Size Photo", "Linked Mobile Number", "Relevant Supporting Proofs as per form"],
+                        mr: ["आधार कार्ड", "पासपोर्ट साईज फोटो", "लिंक मोबाईल नंबर", "अर्जानुरूप संबंधित पूरक कागदपत्रे"]
+                    }
+                }]
+            }
+        ];
+
+        // ==================== 5. VISUAL GUIDES & FAQS ====================
+        const guidesData = [
+            {
+                tag: { en: "Certificates Guide", mr: "दाखले मार्गदर्शक" },
+                title: { en: "How to Apply for Government Certificates", mr: "शासकीय दाखल्यांसाठी अर्ज कसा करावा?" },
+                summary: { en: "Prepare ancestral proofs, school leaving certificates, and 3-year income certificates before applying.", mr: "अर्ज करण्यापूर्वी जुना पुरावा, शाळा सोडल्याचा दाखला व ३ वर्षाचा उत्पन्न दाखला तयार ठेवा." },
+                steps: {
+                    en: [
+                        "Step 1: Verify name spelling matches across Aadhaar, Ration Card & School Leaving Certificate.",
+                        "Step 2: Arrange ancestral caste proof (OBC: before 1967 | NT: before 1961 | SC/ST: before 1950).",
+                        "Step 3: For Central Caste & Non-Creamy Layer, obtain a 3-Year Tahsildar Income Certificate.",
+                        "Step 4: Open the service page, tick ready documents, and verify on WhatsApp (+91 9403355436)."
+                    ],
+                    mr: [
+                        "पायरी १: आधार कार्ड, रेशन कार्ड व शाळा सोडल्याच्या दाखल्यावर नाव एकसारखे असल्याची खात्री करा.",
+                        "पायरी २: आजोबांचा/पंजोबांचा जुना जातीचा पुरावा (OBC: १९६७, NT: १९६१, SC/ST: १९५० पूर्वीचा) तयार ठेवा.",
+                        "पायरी ३: केंद्र सरकार जात प्रमाणपत्र व नॉन क्रिमीलेयरसाठी ३ वर्षाचा तहसीलदार उत्पन्न दाखला काढा.",
+                        "पायरी ४: सेवेच्या पेजवर तयार कागदपत्रे टिक करा व WhatsApp (+91 9403355436) वर तपासणी करा."
+                    ]
+                },
+                link: "#services?cat=govt"
+            },
+            {
+                tag: { en: "Business Combo", mr: "व्यवसाय नोंदणी" },
+                title: { en: "New Business Registration Combo: Udyam + Shop Act + FSSAI", mr: "नवीन व्यवसाय कॉम्बो: उद्यम + शॉप ॲक्ट + फूड लायसन्स" },
+                summary: { en: "Get all 3 essential business licenses for shops, hotels, bakeries, or MSMEs at one place.", mr: "दुकान, हॉटेल, बेकरी किंवा लघु उद्योगासाठी ३ महत्त्वाचे परवाने एकाच ठिकाणी काढा." },
+                steps: {
+                    en: [
+                        "Step 1: Keep Aadhaar, PAN, Bank Passbook, Active Email & Mobile Number ready.",
+                        "Step 2: Take a 4×6 photo of your shop with its signboard for Shop Act License.",
+                        "Step 3: Register Udyam (MSME) for official business identity & bank loan benefits.",
+                        "Step 4: If dealing in food/beverages, complete FSSAI Food License registration."
+                    ],
+                    mr: [
+                        "पायरी १: आधार कार्ड, पॅन कार्ड, बँक पासबुक, अ‍ॅक्टिव्ह ई-मेल व मोबाईल नंबर तयार ठेवा.",
+                        "पायरी २: शॉप ॲक्ट लायसन्ससाठी दुकानाच्या बॅनरसह 4×6 साईज फोटो काढा.",
+                        "पायरी ३: बँक कर्ज व शासकीय सवलतींसाठी उद्यम (MSME) नोंदणी पूर्ण करा.",
+                        "पायरी ४: अन्न व्यवसाय असल्यास फूड लायसन्स (FSSAI) नोंदणी करा."
+                    ]
+                },
+                link: "#services?cat=business"
+            },
+            {
+                tag: { en: "Land & Farmer", mr: "शेतकरी व जमीन" },
+                title: { en: "Land & Farmer Services: Digital 7/12, 8A & Kisan Card", mr: "शेतकरी सेवा: डिजिटल ७/१२, ८अ व AgriStack किसान कार्ड" },
+                summary: { en: "Instant digitally signed land extracts and unified Digital Farmer ID registration.", mr: "डिजिटल स्वाक्षरीयुक्त ७/१२ उतारा व शेतकऱ्यांची डिजिटल ओळख त्वरित मिळवा." },
+                steps: {
+                    en: [
+                        "Step 1: For Digital 7/12 & 8A, share District, Taluka, Village & Gat/Survey Number.",
+                        "Step 2: For AgriStack Kisan Card, bring 7/12, 8A, Aadhaar, Bank Passbook & Pik Pera.",
+                        "Step 3: Complete quick OTP verification on your Aadhaar-linked mobile number."
+                    ],
+                    mr: [
+                        "पायरी १: डिजिटल ७/१२ व ८अ साठी जिल्हा, तालुका, गाव व गट/सर्व्हे क्रमांक सांगा.",
+                        "पायरी २: AgriStack किसान कार्डसाठी ७/१२, ८अ, आधार, बँक पासबुक व पिक पेरा सोबत आणा.",
+                        "पायरी ३: आधार लिंक मोबाईल नंबरवर OTP पडताळणी करून किसान कार्ड नोंदणी पूर्ण करा."
+                    ]
+                },
+                link: "#services?cat=farmer"
+            }
+        ];
+
+        const faqsData = [
+            {
+                q: { en: "Does a Digital 7/12 extract require a physical stamp or signature?", mr: "डिजिटल ७/१२ वर सही-शिक्क्याची गरज असते का?" },
+                a: { en: "No. Since the Maharashtra Revenue Dept Digital 7/12 & 8A extract is digitally signed, it is legally valid everywhere without any separate physical stamp or signature.", mr: "नाही. महाराष्ट्र शासन महसूल विभागाचा डिजिटल ७/१२ व ८अ उतारा डिजिटल स्वाक्षरीत असल्यामुळे त्यावर कोणत्याही वेगळ्या सही-शिक्क्याची आवश्यकता नाही." }
+            },
+            {
+                q: { en: "What are the ancestral proof cutoff years for a State Caste Certificate?", mr: "जातीच्या दाखल्यासाठी किती जुना पुरावा लागतो?" },
+                a: { en: "OBC requires proof before 1967, NT requires proof before 1961, and SC/ST requires proof before 1950.", mr: "OBC प्रवर्गासाठी १९६७ पूर्वीचा, NT प्रवर्गासाठी १९६१ पूर्वीचा आणि SC/ST प्रवर्गासाठी १९५० पूर्वीचा पुरावा आवश्यक असतो." }
+            },
+            {
+                q: { en: "Who needs a Food License (FSSAI)?", mr: "फूड लायसन्स (FSSAI) कोणासाठी आवश्यक आहे?" },
+                a: { en: "Mandatory for tea sellers, hotels, catering, bakeries, dhabas, sweet homes, dairy, cold drinks, panipuri-bhel, fast food, fruit/veg juice sellers, and food transporters.", mr: "चहा विक्रेते, हॉटेल, कॅटरिंग, बेकरी, ढाबा, स्वीट होम्स, दुग्ध व्यावसायिक, पाणीपुरी-भेळ, फास्ट-फूड, ज्यूस विक्रेते व अन्न वाहतूकदारांसाठी अनिवार्य आहे." }
+            },
+            {
+                q: { en: "What is the eligibility for Shravan Bal Yojana?", mr: "श्रावण बाळ योजनेसाठी पात्रता काय आहे?" },
+                a: { en: "Applicant must be 65 years & above (Men/Women) with a Tahsildar Income Certificate below ₹21,000/- annual family income.", mr: "अर्जदाराचे वय ६५ वर्षे व त्यावरील असावे आणि तहसीलदार यांचा वार्षिक उत्पन्न दाखला ₹ २१,०००/- च्या आत असावा." }
+            },
+            {
+                q: { en: "Can I verify my documents on WhatsApp before visiting the center?", mr: "केंद्रावर येण्यापूर्वी WhatsApp वर कागदपत्रे तपासता येतात का?" },
+                a: { en: "Yes! Open any service page, tick the documents you have ready, and click 'Apply / Inquire on WhatsApp' to send your checklist directly to +91 9403355436.", mr: "होय! कोणत्याही सेवेच्या पेजवर जाऊन तयार कागदपत्रे टिक करा आणि थेट +91 9403355436 वर WhatsApp द्वारे पाठवा." }
+            },
+            {
+                q: { en: "What are the center address and office hours?", mr: "केंद्राचा पत्ता आणि कार्यालयीन वेळ काय आहे?" },
+                a: { en: "Address: Kalyani Residential Homes, Nandurbar, Maharashtra (Prop. Ganesh Koli). Office Hours: Monday to Saturday, 9:30 AM – 8:00 PM.", mr: "पत्ता: कल्याणी रेसिडेन्शल होम्स, नंदुरबार, महाराष्ट्र (प्रो. प्रा. गणेश कोळी). वेळ: सोमवार ते शनिवार, सकाळी ९:३० ते रात्री ८:००." }
+            }
+        ];
+
+        // ==================== 6. APPLICATION STATE (DEFAULT LANGUAGE = ENGLISH 'en') ====================
+        let currentLang = localStorage.getItem("ss_portal_lang_v5") || "en";
+        let currentTheme = localStorage.getItem("ss_portal_theme_v5") || "light";
+        let fontSizePx = parseInt(localStorage.getItem("ss_portal_font_v5") || "16", 10);
+        let dirCategory = "all";
+        let dirSearch = "";
+        let faqSearch = "";
+        let currentSlide = 0;
+        let isSliderPaused = false;
+        let slideTimer = null;
+        let checkedDocsMap = {};
+        let openFaqHome = 0;
+        let openFaqPage = 0;
+
+        // ==================== 7. FONT, THEME & LANGUAGE CONTROLS ====================
+        function applyFontSize(px) {
+            fontSizePx = Math.min(19, Math.max(13, px));
+            document.documentElement.style.fontSize = fontSizePx + "px";
+            localStorage.setItem("ss_portal_font_v5", fontSizePx);
+        }
+        document.getElementById("fontDecBtn").addEventListener("click", () => applyFontSize(fontSizePx - 1));
+        document.getElementById("fontResetBtn").addEventListener("click", () => applyFontSize(16));
+        document.getElementById("fontIncBtn").addEventListener("click", () => applyFontSize(fontSizePx + 1));
+
+        function applyTheme(theme) {
+            currentTheme = theme;
+            document.documentElement.setAttribute("data-theme", theme);
+            localStorage.setItem("ss_portal_theme_v5", theme);
+            const isDark = theme === "dark";
+            document.getElementById("sunIcon").classList.toggle("hidden", !isDark);
+            document.getElementById("moonIcon").classList.toggle("hidden", isDark);
+            document.getElementById("themeLabel").textContent = isDark ? "Light" : "Dark";
+        }
+        document.getElementById("themeToggleBtn").addEventListener("click", () => applyTheme(currentTheme === "light" ? "dark" : "light"));
+
+        function applyLanguage(lang) {
+            currentLang = lang;
+            document.documentElement.lang = lang;
+            localStorage.setItem("ss_portal_lang_v5", lang);
+            const t = i18n[lang];
+
+            document.querySelectorAll("[data-i18n]").forEach(el => {
+                const k = el.getAttribute("data-i18n");
+                if (t[k]) el.textContent = t[k];
+            });
+            document.getElementById("brandTitle").textContent = t.brand_short;
+            document.getElementById("brandSubtitle").textContent = t.brand_sub;
+            document.getElementById("langLabel").textContent = lang === "en" ? "मराठी" : "EN";
+            document.getElementById("globalSearchInput").placeholder = t.search_ph;
+            document.getElementById("mobileSearchInput").placeholder = t.search_ph;
+
+            renderMarquee();
+            renderRoute(false);
+        }
+        document.getElementById("langToggleBtn").addEventListener("click", () => applyLanguage(currentLang === "en" ? "mr" : "en"));
+
+        // ==================== 8. NAVIGATION BAR (5 FULL PAGES) ====================
+        const navItems = [
+            { id: "home", href: "#home", icon: "home", key: "nav_home" },
+            { id: "services", href: "#services", icon: "grid", key: "nav_services" },
+            { id: "recruitment", href: "#recruitment", icon: "briefcase", key: "nav_recruitment" },
+            { id: "guides", href: "#guides", icon: "help", key: "nav_guides" },
+            { id: "contact", href: "#contact", icon: "phone", key: "nav_contact" }
+        ];
+
+        function renderNav(activePage) {
+            const t = i18n[currentLang];
+            document.getElementById("desktopNavLinks").innerHTML = navItems.map(item => {
+                const isActive = activePage === item.id;
+                return `
+                    <a href="${item.href}"
+                       class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-lg transition shrink-0 ${isActive ? 'txt-brand font-bold' : 'txt-secondary hover:txt-brand'}"
+                       style="${isActive ? 'background-color: var(--bg-card);' : ''}">
+                        ${ICONS[item.icon]}
+                        <span>${t[item.key]}</span>
+                    </a>
+                `;
+            }).join("");
+
+            document.getElementById("mobileNavPanel").innerHTML = navItems.map(item => {
+                const isActive = activePage === item.id;
+                return `
+                    <a href="${item.href}" onclick="closeMobileMenu()"
+                       class="flex items-center gap-2.5 px-3.5 py-2.5 rounded-xl transition ${isActive ? 'txt-brand font-bold' : 'txt-secondary'}"
+                       style="${isActive ? 'background-color: var(--bg-navbar);' : ''}">
+                        ${ICONS[item.icon]}
+                        <span>${t[item.key]}</span>
+                    </a>
+                `;
+            }).join("");
+        }
+
+        function closeMobileMenu() {
+            document.getElementById("mobileNavPanel").classList.add("hidden");
+            document.getElementById("hamburgerIcon").classList.remove("hidden");
+            document.getElementById("closeMenuIcon").classList.add("hidden");
+        }
+        document.getElementById("mobileMenuToggle").addEventListener("click", () => {
+            const panel = document.getElementById("mobileNavPanel");
+            const isHidden = panel.classList.toggle("hidden");
+            document.getElementById("hamburgerIcon").classList.toggle("hidden", !isHidden);
+            document.getElementById("closeMenuIcon").classList.toggle("hidden", isHidden);
+        });
+        document.getElementById("mobileSearchToggle").addEventListener("click", () => {
+            const panel = document.getElementById("mobileSearchPanel");
+            panel.classList.toggle("hidden");
+            if (!panel.classList.contains("hidden")) document.getElementById("mobileSearchInput").focus();
+        });
+
+        // ==================== 9. GLOBAL INSTANT SEARCH DROPDOWN ====================
+        function setupGlobalSearch(inputId, dropdownId) {
+            const input = document.getElementById(inputId);
+            const dropdown = document.getElementById(dropdownId);
+
+            input.addEventListener("input", () => {
+                const q = input.value.trim().toLowerCase();
+                if (!q) { dropdown.classList.add("hidden"); return; }
+                const matches = servicesData.filter(s =>
+                    s.title.en.toLowerCase().includes(q) ||
+                    s.title.mr.toLowerCase().includes(q) ||
+                    s.keywords.toLowerCase().includes(q)
+                ).slice(0, 6);
+
+                if (matches.length === 0) {
+                    dropdown.innerHTML = `<div class="p-3.5 text-xs txt-muted text-center">${currentLang === "en" ? "No matching services found" : "कोणतीही सेवा सापडली नाही"}</div>`;
+                } else {
+                    dropdown.innerHTML = matches.map(s => `
+                        <a href="#service/${s.id}" onclick="document.getElementById('${dropdownId}').classList.add('hidden'); document.getElementById('${inputId}').value=''; document.getElementById('mobileSearchPanel').classList.add('hidden');"
+                           class="flex items-center justify-between gap-2 px-4 py-2.5 border-b last:border-b-0 hover:opacity-80 transition" style="border-color: var(--border-card);">
+                            <div class="min-w-0">
+                                <p class="text-xs sm:text-sm font-bold txt-primary truncate">${s.title[currentLang]}</p>
+                                <p class="text-[11px] txt-muted truncate">${s.tag[currentLang]}</p>
+                            </div>
+                            <span class="txt-brand shrink-0">${ICONS.arrowRight}</span>
+                        </a>
+                    `).join("");
+                }
+                dropdown.classList.remove("hidden");
+            });
+
+            document.addEventListener("click", e => {
+                if (!input.contains(e.target) && !dropdown.contains(e.target)) dropdown.classList.add("hidden");
+            });
+        }
+        setupGlobalSearch("globalSearchInput", "globalSearchDropdown");
+        setupGlobalSearch("mobileSearchInput", "mobileSearchDropdown");
+
+        // ==================== 10. MARQUEE ====================
+        function renderMarquee() {
+            const chunk = marqueeItems[currentLang].map(m => `
+                <a href="${m.href}" class="inline-flex items-center gap-2.5 mx-6 whitespace-nowrap hover:underline">
+                    <span class="w-1.5 h-1.5 rounded-full bg-amber-400 shrink-0"></span>
+                    <span>${m.text}</span>
+                </a>
+            `).join("");
+            document.getElementById("marqueeTrack").innerHTML = chunk + chunk;
+        }
+
+        // ==================== 11. SPA HASH ROUTER (6 DEDICATED FULL PAGES) ====================
+        function parseRoute() {
+            const raw = (window.location.hash || "#home").slice(1);
+            const [path, queryStr] = raw.split("?");
+            const params = new URLSearchParams(queryStr || "");
+            if (path.startsWith("service/")) {
+                return { page: "service", id: path.slice("service/".length) };
+            }
+            if (["home", "services", "recruitment", "guides", "contact"].includes(path)) {
+                return { page: path, cat: params.get("cat") || null };
+            }
+            return { page: "home" };
+        }
+
+        function renderRoute(scrollTop = true) {
+            clearInterval(slideTimer);
+            const route = parseRoute();
+            const main = document.getElementById("main-view");
+            renderNav(route.page === "service" ? "services" : route.page);
+
+            if (route.page === "home") {
+                main.innerHTML = buildHomePage();
+                initHeroCarousel();
+            } else if (route.page === "services") {
+                if (route.cat) dirCategory = route.cat;
+                main.innerHTML = buildServicesPage();
+                bindServicesPageEvents();
+            } else if (route.page === "service") {
+                const srv = servicesData.find(s => s.id === route.id) || servicesData[0];
+                main.innerHTML = buildServiceDetailPage(srv);
+            } else if (route.page === "recruitment") {
+                main.innerHTML = buildRecruitmentPage();
+            } else if (route.page === "guides") {
+                main.innerHTML = buildGuidesPage();
+                bindFaqSearchEvent();
+            } else if (route.page === "contact") {
+                main.innerHTML = buildContactPage();
+                bindContactForm();
+            }
+
+            if (scrollTop) window.scrollTo({ top: 0, behavior: "smooth" });
+        }
+
+        window.addEventListener("hashchange", () => renderRoute(true));
+
+        // ==================== 12. PAGE 1: HOME PAGE ====================
+        function buildHomePage() {
+            const en = currentLang === "en";
+            const featuredIds = ["digital-712", "income-cert", "food-license", "kisan-card"];
+            const featured = featuredIds.map(id => servicesData.find(s => s.id === id));
+
+            return `
+            <div class="space-y-8 sm:space-y-10">
+                <!-- 4-SLIDE WARM EDITORIAL HERO CAROUSEL (NO LOGOS, NO PROGRESS BARS) -->
+                <section>
+                    <div id="heroCarousel" class="relative overflow-hidden rounded-[20px] border" style="border-color: var(--border-card);">
+                        <div id="slidesTrack" class="flex transition-transform duration-700 ease-out">
+                            ${heroSlides.map(s => `
+                                <div class="w-full shrink-0 px-6 py-8 sm:px-12 sm:py-12 md:px-14 md:py-14" style="background: var(--bg-hero-grad);">
+                                    <div class="max-w-2xl space-y-4">
+                                        <span class="inline-block text-xs font-bold px-3.5 py-1 rounded-full border" style="background-color: var(--bg-card); color: var(--text-brand); border-color: var(--border-card);">${s.tag[currentLang]}</span>
+                                        <h2 class="text-2xl sm:text-3xl md:text-4xl font-extrabold txt-brand leading-tight tracking-tight">${s.title[currentLang]}</h2>
+                                        <p class="text-xs sm:text-sm md:text-base txt-secondary leading-relaxed">${s.sub[currentLang]}</p>
+                                        <div class="pt-2">
+                                            <a href="${s.href}" class="btn-pill-solid inline-flex items-center gap-2 px-6 py-2.5 text-xs sm:text-sm font-bold shadow-sm">
+                                                <span>${s.cta[currentLang]}</span>
+                                                ${ICONS.arrowRight}
+                                            </a>
+                                        </div>
+                                    </div>
+                                </div>
+                            `).join("")}
+                        </div>
+
+                        <!-- Left / Right Carousel Arrows (Desktop) -->
+                        <button onclick="goToSlide(currentSlide - 1)" type="button" aria-label="Previous slide"
+                                class="hidden sm:flex absolute left-3 top-1/2 -translate-y-1/2 w-9 h-9 rounded-full items-center justify-center border txt-brand shadow-sm transition hover:scale-105 cursor-pointer"
+                                style="background-color: var(--bg-card); border-color: var(--border-card);">
+                            ${ICONS.chevronLeft}
+                        </button>
+                        <button onclick="goToSlide(currentSlide + 1)" type="button" aria-label="Next slide"
+                                class="hidden sm:flex absolute right-3 top-1/2 -translate-y-1/2 w-9 h-9 rounded-full items-center justify-center border txt-brand shadow-sm transition hover:scale-105 cursor-pointer"
+                                style="background-color: var(--bg-card); border-color: var(--border-card);">
+                            ${ICONS.chevronRight}
+                        </button>
+                    </div>
+
+                    <!-- Minimal Pill Dots + Separate Circular Pause/Play Button -->
+                    <div class="flex items-center justify-center gap-2.5 mt-4">
+                        <div id="slideDotsCapsule" class="inline-flex items-center gap-2 px-3.5 py-2 rounded-full" style="background-color: var(--bg-navbar);">
+                            ${heroSlides.map((_, i) => `
+                                <button onclick="goToSlide(${i})" type="button" aria-label="Slide ${i + 1}"
+                                        class="w-2 h-2 rounded-full transition-all cursor-pointer ${i === currentSlide ? 'scale-125' : 'opacity-35'}"
+                                        style="background-color: var(--accent-solid);"></button>
+                            `).join("")}
+                        </div>
+                        <button id="pausePlayBtn" onclick="toggleSliderPause()" type="button" aria-label="Pause or Play Slider"
+                                class="w-8 h-8 rounded-full inline-flex items-center justify-center txt-brand transition hover:opacity-80 cursor-pointer"
+                                style="background-color: var(--bg-navbar);">
+                            ${isSliderPaused ? ICONS.play : ICONS.pause}
+                        </button>
+                    </div>
+                </section>
+
+                <!-- MANDALA-PATTERNED LAVENDER CONTAINER: ACCESS SEVA SERVICES -->
+                <section class="mandala-section p-5 sm:p-8">
+                    <div class="relative z-10">
+                        <h2 class="text-xl sm:text-2xl font-extrabold txt-brand mb-5 sm:mb-6">
+                            ${en ? "Access Seva Services" : "प्रमुख सेवांपर्यंत पोहोचा"}
+                        </h2>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 sm:gap-5">
+                            ${featured.map(s => `
+                                <a href="#service/${s.id}" class="uidai-card uidai-card-interactive p-5 sm:p-6 flex flex-col justify-between min-h-[172px]">
+                                    <div>
+                                        <div class="txt-brand mb-3">${ICONS[s.icon]}</div>
+                                        <h3 class="text-base sm:text-lg font-extrabold txt-primary leading-snug mb-1.5">${s.title[currentLang]}</h3>
+                                        <p class="text-xs sm:text-sm txt-secondary leading-relaxed line-clamp-2">${s.desc[currentLang]}</p>
+                                    </div>
+                                    <div class="mt-5 flex items-center justify-between gap-2">
+                                        <span class="circle-arrow">${ICONS.arrowRight}</span>
+                                        <span class="text-xs font-semibold txt-muted">${s.tag[currentLang]}</span>
+                                    </div>
+                                </a>
+                            `).join("")}
+                        </div>
+                        <div class="mt-6 sm:mt-7 text-center">
+                            <a href="#services" class="btn-pill-outline inline-flex items-center justify-center gap-2 px-7 py-2.5 text-sm font-bold w-full sm:w-auto">
+                                <span>${en ? "View All 20 Services" : "सर्व २० सेवा पहा"}</span>
+                                ${ICONS.arrowRight}
+                            </a>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- 3 UTILITY CARDS ROW (LAVENDER + LAVENDER + MINT GREEN HELPLINE) -->
+                <section class="grid grid-cols-1 md:grid-cols-3 gap-4 sm:gap-5">
+                    <div class="card-lavender p-6 flex flex-col justify-between">
+                        <div>
+                            <h3 class="text-base sm:text-lg font-extrabold txt-brand mb-2">${en ? "Document Checklists" : "कागदपत्रे चेकलिस्ट"}</h3>
+                            <p class="text-xs sm:text-sm txt-secondary leading-relaxed mb-5">${en ? "Check official documents required for all 20 government, business & farmer services." : "सर्व २० शासकीय, व्यवसाय व शेतकरी सेवांसाठी लागणारी अधिकृत कागदपत्रे तपासा."}</p>
+                        </div>
+                        <div><a href="#services" class="btn-pill-outline inline-flex items-center gap-1.5 px-5 py-2 text-xs sm:text-sm font-bold">${en ? "Explore All Services" : "सर्व सेवा पहा"}</a></div>
+                    </div>
+
+                    <div class="card-lavender p-6 flex flex-col justify-between">
+                        <div>
+                            <h3 class="text-base sm:text-lg font-extrabold txt-brand mb-2">${en ? "Visit Center in Nandurbar" : "नंदुरबार सेवा केंद्रास भेट द्या"}</h3>
+                            <p class="text-xs sm:text-sm txt-secondary leading-relaxed mb-5">${en ? "Kalyani Residential Homes, Nandurbar • Mon–Sat: 9:30 AM – 8:00 PM." : "कल्याणी रेसिडेन्शल होम्स, नंदुरबार • सोम–शनि: सकाळी ९:३० ते रात्री ८:००."}</p>
+                        </div>
+                        <div><a href="#contact" class="btn-pill-outline inline-flex items-center gap-1.5 px-5 py-2 text-xs sm:text-sm font-bold">${en ? "Center Details" : "पत्ता व संपर्क"}</a></div>
+                    </div>
+
+                    <div class="card-mint p-6 flex flex-col justify-between">
+                        <div>
+                            <h3 class="text-sm sm:text-base font-bold txt-primary mb-2">${en ? "Need Help?" : "मदत हवी आहे का?"}</h3>
+                            <a href="tel:+919403355436" class="inline-flex items-center gap-3 mb-1.5 group">
+                                <span class="w-10 h-10 rounded-full bg-emerald-600/15 text-emerald-700 dark:text-emerald-400 flex items-center justify-center shrink-0">${ICONS.phone}</span>
+                                <span class="text-xl sm:text-2xl font-extrabold tracking-tight txt-primary group-hover:underline">+91 9403355436</span>
+                            </a>
+                            <p class="text-xs font-semibold txt-secondary mb-4">${i18n[currentLang].prop_full}</p>
+                        </div>
+                        <div class="flex flex-wrap items-center gap-2">
+                            <a href="tel:+919403355436" class="btn-pill-outline inline-flex items-center gap-1.5 px-4 py-1.5 text-xs font-bold">${en ? "Call Now" : "कॉल करा"}</a>
+                            <a href="https://wa.me/919403355436" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold transition">WhatsApp</a>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- EXPLORE SERVICE CATEGORIES (3 PASTEL BLUSH-LAVENDER CARDS) -->
+                <section class="space-y-5">
+                    <h2 class="text-xl sm:text-2xl font-extrabold txt-brand">${en ? "Explore Service Categories" : "सेवा विभाग एक्सप्लोर करा"}</h2>
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-4 sm:gap-5">
+                        ${[
+                            { cat: "govt", icon: "shield", t: { en: "Government Certificates", mr: "शासकीय दाखले" }, d: { en: "Income, State & Central Caste, Non-Creamy Layer, Domicile, Senior Citizen, Solvency, Marriage & Gazette.", mr: "उत्पन्न, राज्य व केंद्र जात, नॉन क्रिमीलेयर, अधिवास, जेष्ठ नागरिक, पत दाखला, विवाह व राजपत्र." } },
+                            { cat: "business", icon: "store", t: { en: "Business Licenses", mr: "व्यवसाय परवाने" }, d: { en: "Food License (FSSAI), Shop Act License (Registration & Renewal) & Udyam (MSME) Registration.", mr: "फूड लायसन्स (FSSAI), शॉप ॲक्ट लायसन्स (नोंदणी व नूतनीकरण) व उद्यम (MSME) नोंदणी." } },
+                            { cat: "farmer", icon: "sprout", t: { en: "Farmer & Welfare Schemes", mr: "शेतकरी व कल्याणकारी योजना" }, d: { en: "Digital 7/12 & 8A, AgriStack Kisan Card, Farmer & Small Landholder Certs, Shravan Bal & PM Vidyalakshmi.", mr: "डिजिटल ७/१२ व ८अ, किसान कार्ड, शेतकरी व अल्प भूधारक दाखला, श्रावण बाळ व पीएम विद्यालक्ष्मी." } }
+                        ].map(c => `
+                            <a href="#services?cat=${c.cat}" class="card-eco p-6 flex flex-col justify-between">
+                                <div>
+                                    <div class="w-10 h-10 rounded-xl flex items-center justify-center txt-brand mb-3.5" style="background-color: var(--bg-card);">${ICONS[c.icon]}</div>
+                                    <h3 class="text-base sm:text-lg font-extrabold txt-brand mb-1.5">${c.t[currentLang]}</h3>
+                                    <p class="text-xs sm:text-sm txt-secondary leading-relaxed mb-5">${c.d[currentLang]}</p>
+                                </div>
+                                <span class="inline-flex items-center gap-1.5 text-xs font-bold txt-brand">
+                                    <span>${en ? "Explore Category" : "विभाग पहा"}</span>${ICONS.arrowRight}
+                                </span>
+                            </a>
+                        `).join("")}
+                    </div>
+                </section>
+
+                <!-- CID RECRUITMENT 2026 CONSTELLATION BANNER (NO LOGO) -->
+                <section class="relative rounded-[20px] border p-6 sm:p-9 overflow-hidden" style="background-color: var(--bg-constellation); border-color: var(--border-card);">
+                    <svg class="hidden md:block absolute right-0 top-0 h-full w-1/2 pointer-events-none opacity-35" viewBox="0 0 400 240" fill="none">
+                        <g stroke="#6366F1" stroke-width="0.9">
+                            <line x1="80" y1="40" x2="170" y2="90"/><line x1="170" y1="90" x2="260" y2="50"/><line x1="260" y1="50" x2="350" y2="110"/>
+                            <line x1="170" y1="90" x2="210" y2="180"/><line x1="210" y1="180" x2="320" y2="195"/><line x1="260" y1="50" x2="320" y2="195"/>
+                        </g>
+                        <g fill="#231F52">
+                            <circle cx="80" cy="40" r="3.5"/><circle cx="170" cy="90" r="4.5"/><circle cx="260" cy="50" r="3.5"/><circle cx="350" cy="110" r="4"/><circle cx="210" cy="180" r="4"/><circle cx="320" cy="195" r="3.5"/>
+                        </g>
+                    </svg>
+                    <div class="relative z-10 max-w-2xl">
+                        <span class="inline-block text-xs font-bold px-3.5 py-1 rounded-full mb-3 border" style="background-color: var(--bg-card); color: var(--text-brand); border-color: var(--border-card);">
+                            ${en ? "CID Maharashtra Recruitment 2026 • Last Date: 11 March 2026" : "CID महाराष्ट्र भरती २०२६ • अंतिम दिनांक: ११ मार्च २०२६"}
+                        </span>
+                        <h2 class="text-xl sm:text-2xl font-extrabold txt-brand leading-snug mb-2">
+                            ${en ? "Assistant State Examiner of Documents — 16 Posts" : "सहायक शासकीय दस्तऐवज परीक्षक — १६ पदे"}
+                        </h2>
+                        <p class="text-xs sm:text-sm txt-secondary leading-relaxed mb-5">
+                            ${en ? "Qualification: Science Degree (Chemistry & Physics or Forensic Science) • Age: 18–38 years • Fee: Open ₹1,000/- | Reserved ₹900/-." : "पात्रता: विज्ञान पदवी (रसायन व भौतिकशास्त्र किंवा न्यायसहाय्यक विज्ञान) • वय: १८–३८ वर्षे • शुल्क: अमागास ₹१,०००/- | मागासवर्गीय ₹९००/-."}
+                        </p>
+                        <a href="#recruitment" class="btn-pill-solid inline-flex items-center gap-2 px-6 py-2.5 text-xs sm:text-sm font-bold">
+                            <span>${en ? "View Recruitment Page" : "भरती तपशील पहा"}</span>${ICONS.arrowRight}
+                        </a>
+                    </div>
+                </section>
+
+                <!-- HAVE A DOUBT? ROUNDED LAVENDER CONTAINER -->
+                <section class="mandala-section p-5 sm:p-8">
+                    <div class="relative z-10">
+                        <h2 class="text-xl sm:text-2xl font-extrabold txt-brand mb-6">${en ? "Have a Doubt?" : "काही शंका आहेत का?"}</h2>
+                        <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 sm:gap-8 items-start">
+                            <!-- Left: 3 Vertical Visual Guide Cards -->
+                            <div class="lg:col-span-6 space-y-3">
+                                <div class="flex items-center justify-between">
+                                    <h3 class="text-sm sm:text-base font-bold txt-brand">${en ? "Visual Service Guides" : "सेवा मार्गदर्शक"}</h3>
+                                    <a href="#guides" class="text-xs font-bold txt-brand hover:underline inline-flex items-center gap-1">${en ? "View All" : "सर्व पहा"} ${ICONS.arrowRight}</a>
+                                </div>
+                                <div class="grid grid-cols-3 gap-2.5 sm:gap-3.5">
+                                    ${guidesData.map((g, i) => {
+                                        const bgs = ["from-[#231F52] to-[#0E0D21]", "from-[#2F286D] to-[#110E28]", "from-[#1E3A5F] to-[#0B1726]"];
+                                        const ic = ["shield", "store", "sprout"][i];
+                                        return `
+                                            <a href="#guides" class="group h-48 sm:h-56 rounded-2xl p-3 sm:p-4 flex flex-col justify-between bg-gradient-to-b ${bgs[i]} text-white transition hover:-translate-y-1">
+                                                <span class="text-[10px] font-bold bg-white/15 px-2 py-0.5 rounded-full w-fit">${g.tag[currentLang]}</span>
+                                                <div class="w-10 h-10 rounded-full bg-white text-[#231F52] flex items-center justify-center mx-auto shadow-md group-hover:scale-110 transition">${ICONS[ic]}</div>
+                                                <p class="text-[11px] sm:text-xs font-bold leading-snug line-clamp-3">${g.title[currentLang]}</p>
+                                            </a>
+                                        `;
+                                    }).join("")}
+                                </div>
+                            </div>
+
+                            <!-- Right: 4 Expandable White FAQ Accordions -->
+                            <div class="lg:col-span-6 space-y-3">
+                                <div class="flex items-center justify-between">
+                                    <h3 class="text-sm sm:text-base font-bold txt-brand">${en ? "Frequently Asked Questions" : "नेहमीचे प्रश्न"}</h3>
+                                    <a href="#guides" class="text-xs font-bold txt-brand hover:underline inline-flex items-center gap-1">${en ? "View All FAQs" : "सर्व प्रश्न पहा"} ${ICONS.arrowRight}</a>
+                                </div>
+                                <div id="homeFaqList" class="space-y-2.5">
+                                    ${faqsData.slice(0, 4).map((f, idx) => renderFaqItem(f, idx, openFaqHome === idx, "toggleHomeFaq")).join("")}
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+            </div>`;
+        }
+
+        function renderFaqItem(f, idx, isOpen, fnName) {
+            return `
+                <div class="rounded-xl border overflow-hidden" style="background-color: var(--bg-card); border-color: var(--border-card);">
+                    <button onclick="${fnName}(${idx})" type="button" class="w-full px-4 py-3.5 text-left flex items-center justify-between gap-3 cursor-pointer">
+                        <span class="text-xs sm:text-sm font-bold txt-primary leading-snug">${f.q[currentLang]}</span>
+                        <span class="txt-muted shrink-0 transition-transform ${isOpen ? 'rotate-180' : ''}">${ICONS.chevronDown}</span>
+                    </button>
+                    <div class="${isOpen ? 'block' : 'hidden'} px-4 pb-3.5 text-xs sm:text-sm txt-secondary leading-relaxed border-t pt-2.5" style="border-color: var(--border-card);">
+                        ${f.a[currentLang]}
+                    </div>
+                </div>
+            `;
+        }
+        function toggleHomeFaq(idx) {
+            openFaqHome = openFaqHome === idx ? -1 : idx;
+            const list = document.getElementById("homeFaqList");
+            if (list) list.innerHTML = faqsData.slice(0, 4).map((f, i) => renderFaqItem(f, i, openFaqHome === i, "toggleHomeFaq")).join("");
+        }
+
+        // Hero Carousel Controls
+        function initHeroCarousel() {
+            updateSlideDOM();
+            startCarouselAutoplay();
+            const el = document.getElementById("heroCarousel");
+            if (!el) return;
+            let touchX = 0;
+            el.addEventListener("touchstart", e => { touchX = e.changedTouches[0].screenX; }, { passive: true });
+            el.addEventListener("touchend", e => {
+                const diff = touchX - e.changedTouches[0].screenX;
+                if (Math.abs(diff) > 40) goToSlide(diff > 0 ? currentSlide + 1 : currentSlide - 1);
+            }, { passive: true });
+        }
+        function updateSlideDOM() {
+            const track = document.getElementById("slidesTrack");
+            const capsule = document.getElementById("slideDotsCapsule");
+            if (!track || !capsule) return;
+            track.style.transform = `translateX(-${currentSlide * 100}%)`;
+            Array.from(capsule.children).forEach((dot, i) => {
+                dot.className = `w-2 h-2 rounded-full transition-all cursor-pointer ${i === currentSlide ? 'scale-125' : 'opacity-35'}`;
+            });
+        }
+        function goToSlide(idx) {
+            currentSlide = (idx + heroSlides.length) % heroSlides.length;
+            updateSlideDOM();
+            if (!isSliderPaused) startCarouselAutoplay();
+        }
+        function toggleSliderPause() {
+            isSliderPaused = !isSliderPaused;
+            const btn = document.getElementById("pausePlayBtn");
+            if (btn) btn.innerHTML = isSliderPaused ? ICONS.play : ICONS.pause;
+            if (isSliderPaused) clearInterval(slideTimer);
+            else startCarouselAutoplay();
+        }
+        function startCarouselAutoplay() {
+            clearInterval(slideTimer);
+            if (isSliderPaused) return;
+            slideTimer = setInterval(() => {
+                currentSlide = (currentSlide + 1) % heroSlides.length;
+                updateSlideDOM();
+            }, 5000);
+        }
+
+        // ==================== 13. PAGE 2: ALL SERVICES PAGE ====================
+        function getTotalDocs(s) {
+            return s.groups.reduce((sum, g) => sum + g.items[currentLang].length, 0);
+        }
+
+        function buildServicesPage() {
+            const en = currentLang === "en";
+            return `
+            <div class="space-y-6">
+                <div class="flex flex-wrap items-center justify-between gap-3">
+                    <nav class="text-xs font-semibold txt-muted flex items-center gap-1.5">
+                        <a href="#home" class="hover:txt-brand hover:underline">${en ? "Home" : "मुखपृष्ठ"}</a>
+                        <span>›</span>
+                        <span class="txt-brand">${en ? "All Services" : "सर्व सेवा"}</span>
+                    </nav>
+                    <a href="#home" class="btn-pill-outline inline-flex items-center gap-1.5 px-4 py-1.5 text-xs font-bold">${ICONS.arrowLeft}<span>${i18n[currentLang].back_btn}</span></a>
+                </div>
+
+                <div class="mandala-section p-6 sm:p-8">
+                    <div class="relative z-10 flex flex-col md:flex-row md:items-end justify-between gap-4">
+                        <div>
+                            <h1 class="text-2xl sm:text-3xl font-extrabold txt-brand">${en ? "All Services & Document Directory" : "सर्व सेवा व कागदपत्रे यादी"}</h1>
+                            <p class="text-xs sm:text-sm txt-secondary mt-1.5">${en ? "Select any service to open its full interactive document checklist & WhatsApp application page." : "कोणत्याही सेवेवर क्लिक करून सविस्तर कागदपत्रे चेकलिस्ट व अर्ज माहिती पहा."}</p>
+                        </div>
+                        <span class="inline-flex items-center px-3.5 py-1.5 rounded-full text-xs font-extrabold border w-fit" style="background-color: var(--bg-card); color: var(--text-brand); border-color: var(--border-card);">
+                            ${en ? "20 Services Available" : "एकूण २० सेवा उपलब्ध"}
+                        </span>
+                    </div>
+                </div>
+
+                <div class="flex flex-col md:flex-row md:items-center justify-between gap-3">
+                    <div class="flex items-center gap-2 overflow-x-auto no-scrollbar pb-1">
+                        ${categories.map(c => `
+                            <button onclick="setDirCategory('${c.id}')" type="button"
+                                    class="whitespace-nowrap px-4 py-2 rounded-full text-xs font-bold transition shrink-0 cursor-pointer ${dirCategory === c.id ? 'btn-pill-solid' : 'border txt-secondary hover:txt-brand'}"
+                                    style="${dirCategory === c.id ? '' : 'background-color: var(--bg-card); border-color: var(--border-card);'}">
+                                ${c[currentLang]}
+                            </button>
+                        `).join("")}
+                    </div>
+                    <div class="relative w-full md:w-72 shrink-0">
+                        <input type="text" id="dirSearchInput" value="${dirSearch}"
+                               class="w-full pl-4 pr-9 py-2 text-sm rounded-full border focus:outline-none focus:ring-2 focus:ring-[#231F52]"
+                               style="background-color: var(--bg-card-subtle); border-color: var(--border-card); color: var(--text-primary);"
+                               placeholder="${i18n[currentLang].search_ph}">
+                    </div>
+                </div>
+
+                <div id="dirServicesGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-5">
+                    ${renderServicesGridCards()}
+                </div>
+            </div>`;
+        }
+
+        function renderServicesGridCards() {
+            const q = dirSearch.trim().toLowerCase();
+            const filtered = servicesData.filter(s => {
+                const matchCat = dirCategory === "all" || s.cat === dirCategory;
+                const matchQ = !q || s.title.en.toLowerCase().includes(q) || s.title.mr.toLowerCase().includes(q) || s.keywords.toLowerCase().includes(q);
+                return matchCat && matchQ;
+            });
+
+            if (filtered.length === 0) {
+                return `
+                    <div class="col-span-full text-center py-12 rounded-2xl border" style="background-color: var(--bg-card-subtle); border-color: var(--border-card);">
+                        <p class="text-base font-bold txt-primary mb-2">${currentLang === "en" ? "No matching services found" : "कोणतीही सेवा सापडली नाही"}</p>
+                        <button onclick="resetDirFilters()" type="button" class="btn-pill-solid px-5 py-2 text-xs font-bold cursor-pointer">
+                            ${currentLang === "en" ? "Show All 20 Services" : "सर्व २० सेवा पहा"}
+                        </button>
+                    </div>`;
+            }
+
+            return filtered.map(s => `
+                <a href="#service/${s.id}" class="uidai-card uidai-card-interactive p-5 flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between gap-2 mb-3">
+                            <span class="txt-brand">${ICONS[s.icon]}</span>
+                            <span class="text-[11px] font-bold px-2.5 py-0.5 rounded-full" style="background-color: var(--bg-navbar); color: var(--text-brand);">
+                                ${getTotalDocs(s)} ${i18n[currentLang].docs_word}
+                            </span>
+                        </div>
+                        <h3 class="text-sm sm:text-base font-extrabold txt-primary leading-snug mb-1.5">${s.title[currentLang]}</h3>
+                        <p class="text-xs txt-secondary leading-relaxed line-clamp-2 mb-4">${s.desc[currentLang]}</p>
+                    </div>
+                    <div class="flex items-center justify-between pt-2">
+                        <span class="circle-arrow">${ICONS.arrowRight}</span>
+                        <span class="text-[11px] font-semibold txt-muted">${s.tag[currentLang]}</span>
+                    </div>
+                </a>
+            `).join("");
+        }
+
+        function bindServicesPageEvents() {
+            const inp = document.getElementById("dirSearchInput");
+            if (inp) {
+                inp.addEventListener("input", e => {
+                    dirSearch = e.target.value;
+                    document.getElementById("dirServicesGrid").innerHTML = renderServicesGridCards();
+                });
+            }
+        }
+        function setDirCategory(catId) { dirCategory = catId; renderRoute(false); }
+        function resetDirFilters() { dirCategory = "all"; dirSearch = ""; renderRoute(false); }
+
+        // ==================== 14. PAGE 3: FULL SERVICE DETAIL PAGE ====================
+        function buildServiceDetailPage(s) {
+            const en = currentLang === "en";
+            const other = en ? "mr" : "en";
+            if (!checkedDocsMap[s.id]) checkedDocsMap[s.id] = new Set();
+            const checkedSet = checkedDocsMap[s.id];
+            const totalDocs = getTotalDocs(s);
+            const related = servicesData.filter(x => x.cat === s.cat && x.id !== s.id).slice(0, 4);
+
+            let idxCounter = 0;
+            const groupsHtml = s.groups.map(g => {
+                const itemsHtml = g.items[currentLang].map(item => {
+                    const idx = idxCounter++;
+                    const isChecked = checkedSet.has(idx);
+                    return `
+                        <label class="flex items-start gap-3 p-3.5 rounded-xl border cursor-pointer transition select-none"
+                               style="background-color: ${isChecked ? 'rgba(16,185,129,0.09)' : 'var(--bg-card-subtle)'}; border-color: ${isChecked ? '#10B981' : 'var(--border-card)'};">
+                            <input type="checkbox" onchange="toggleServiceDoc('${s.id}', ${idx})" ${isChecked ? 'checked' : ''}
+                                   class="mt-0.5 w-4 h-4 rounded text-emerald-600 cursor-pointer shrink-0">
+                            <span class="text-xs sm:text-sm leading-relaxed ${isChecked ? 'line-through text-emerald-600 font-semibold' : 'txt-primary font-medium'}">${item}</span>
+                        </label>
+                    `;
+                }).join("");
+                return `
+                    <div>
+                        <h3 class="text-xs font-extrabold uppercase tracking-wider txt-brand mb-2.5">${g.label[currentLang]}</h3>
+                        <div class="space-y-2">${itemsHtml}</div>
+                    </div>
+                `;
+            }).join("");
+
+            return `
+            <div class="space-y-6">
+                <div class="flex flex-wrap items-center justify-between gap-3">
+                    <nav class="text-xs font-semibold txt-muted flex items-center gap-1.5 flex-wrap">
+                        <a href="#home" class="hover:txt-brand hover:underline">${en ? "Home" : "मुखपृष्ठ"}</a>
+                        <span>›</span>
+                        <a href="#services" class="hover:txt-brand hover:underline">${en ? "All Services" : "सर्व सेवा"}</a>
+                        <span>›</span>
+                        <span class="txt-brand">${s.title[currentLang]}</span>
+                    </nav>
+                    <a href="#services" class="btn-pill-outline inline-flex items-center gap-1.5 px-4 py-1.5 text-xs font-bold">${ICONS.arrowLeft}<span>${i18n[currentLang].back_btn}</span></a>
+                </div>
+
+                <div class="mandala-section p-6 sm:p-8">
+                    <div class="relative z-10 flex flex-col sm:flex-row sm:items-start gap-4">
+                        <div class="w-12 h-12 rounded-2xl flex items-center justify-center txt-brand shrink-0 border" style="background-color: var(--bg-card); border-color: var(--border-card);">
+                            ${ICONS[s.icon]}
+                        </div>
+                        <div class="space-y-2">
+                            <span class="inline-block text-[11px] font-bold px-3 py-0.5 rounded-full border" style="background-color: var(--bg-card); color: var(--text-brand); border-color: var(--border-card);">
+                                ${s.tag[currentLang]}
+                            </span>
+                            <h1 class="text-2xl sm:text-3xl font-extrabold txt-brand leading-tight">${s.title[currentLang]}</h1>
+                            <p class="text-xs sm:text-sm font-medium txt-muted">${s.title[other]}</p>
+                            <p class="text-xs sm:text-sm txt-secondary leading-relaxed max-w-3xl pt-1">${s.desc[currentLang]}</p>
+                        </div>
+                    </div>
+                    ${s.info[currentLang] ? `
+                        <div class="relative z-10 mt-5 p-4 rounded-xl border flex items-start gap-3 text-xs sm:text-sm leading-relaxed"
+                             style="background-color: var(--bg-card); border-color: var(--border-card);">
+                            <span class="txt-brand shrink-0 mt-0.5">${ICONS.info}</span>
+                            <p class="txt-secondary">${s.info[currentLang]}</p>
+                        </div>
+                    ` : ""}
+                </div>
+
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+                    <!-- Left: Interactive Document Checklist (Numeric Badge ONLY, NO Progress Bar) -->
+                    <div class="lg:col-span-8 uidai-card p-5 sm:p-7 space-y-5">
+                        <div class="flex flex-wrap items-center justify-between gap-3 pb-4 border-b" style="border-color: var(--border-card);">
+                            <h2 class="text-base sm:text-lg font-extrabold txt-primary">${en ? "Interactive Document Checklist" : "आवश्यक कागदपत्रे चेकलिस्ट"}</h2>
+                            <span class="text-xs font-extrabold px-3.5 py-1.5 rounded-full" style="background-color: var(--bg-navbar); color: var(--text-brand);">
+                                ${i18n[currentLang].ready_counter(checkedSet.size, totalDocs)}
+                            </span>
+                        </div>
+
+                        <div class="space-y-5">${groupsHtml}</div>
+
+                        <div class="pt-4 border-t flex flex-wrap items-center gap-2.5" style="border-color: var(--border-card);">
+                            <button onclick="copyServiceChecklist('${s.id}')" type="button" class="btn-pill-outline inline-flex items-center gap-2 px-4 py-2 text-xs font-bold cursor-pointer">
+                                ${ICONS.copy}
+                                <span>${en ? "Copy Document List" : "यादी कॉपी करा"}</span>
+                            </button>
+                            <button onclick="tickAllDocs('${s.id}', true)" type="button" class="px-4 py-2 rounded-full text-xs font-bold border txt-secondary hover:txt-brand cursor-pointer" style="border-color: var(--border-card);">
+                                ${en ? "Mark All Ready" : "सर्व टिक करा"}
+                            </button>
+                            <button onclick="tickAllDocs('${s.id}', false)" type="button" class="px-4 py-2 rounded-full text-xs font-bold border txt-secondary hover:txt-brand cursor-pointer" style="border-color: var(--border-card);">
+                                ${en ? "Reset" : "रीसेट करा"}
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Right Sticky Action Sidebar -->
+                    <aside class="lg:col-span-4 space-y-4 lg:sticky lg:top-16">
+                        <div class="uidai-card p-5 space-y-3.5">
+                            <h3 class="text-base font-extrabold txt-brand">${en ? "Apply / Inquire on WhatsApp" : "थेट WhatsApp वर अर्ज करा"}</h3>
+                            <p class="text-xs txt-secondary leading-relaxed">
+                                ${en ? "Send this service along with your ready and pending documents directly to our center." : "तुम्ही टिक केलेल्या तयार व बाकी कागदपत्रांच्या यादीसह थेट आमच्या केंद्रावर संदेश पाठवा."}
+                            </p>
+                            <button onclick="sendServiceWhatsApp('${s.id}')" type="button"
+                                    class="w-full bg-emerald-600 hover:bg-emerald-700 text-white font-bold py-3 px-4 rounded-full text-xs sm:text-sm transition flex items-center justify-center gap-2 cursor-pointer">
+                                ${ICONS.whatsapp}
+                                <span>${en ? "Apply / Inquire on WhatsApp" : "WhatsApp वर पाठवा"}</span>
+                            </button>
+                        </div>
+
+                        <div class="card-mint p-5 space-y-3">
+                            <h3 class="text-sm font-extrabold txt-primary">${en ? "Call Our Center" : "थेट कॉल करा"}</h3>
+                            <a href="tel:+919403355436" class="flex items-center gap-2.5 text-lg font-extrabold txt-primary hover:underline">
+                                <span class="w-9 h-9 rounded-full bg-emerald-600/15 text-emerald-700 dark:text-emerald-400 flex items-center justify-center shrink-0">${ICONS.phone}</span>
+                                <span>+91 9403355436</span>
+                            </a>
+                            <div class="text-xs txt-secondary space-y-1.5 pt-2 border-t" style="border-color: var(--border-mint);">
+                                <p class="flex items-center gap-2"><span class="shrink-0">${ICONS.user}</span><span>${i18n[currentLang].prop_full}</span></p>
+                                <p class="flex items-start gap-2"><span class="shrink-0 mt-0.5">${ICONS.pin}</span><span>${i18n[currentLang].addr_full}</span></p>
+                            </div>
+                        </div>
+                    </aside>
+                </div>
+
+                ${related.length ? `
+                    <section class="pt-4 space-y-4">
+                        <h3 class="text-lg font-extrabold txt-brand">${en ? "Related Services" : "संबंधित सेवा"}</h3>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+                            ${related.map(r => `
+                                <a href="#service/${r.id}" class="uidai-card uidai-card-interactive p-4 flex flex-col justify-between gap-3">
+                                    <div>
+                                        <p class="text-xs font-extrabold txt-primary leading-snug mb-1">${r.title[currentLang]}</p>
+                                        <p class="text-[11px] txt-muted">${r.tag[currentLang]}</p>
+                                    </div>
+                                    <span class="inline-flex items-center gap-1 text-xs font-bold txt-brand">${en ? "View" : "पहा"} ${ICONS.arrowRight}</span>
+                                </a>
+                            `).join("")}
+                        </div>
+                    </section>
+                ` : ""}
+            </div>`;
+        }
+
+        function toggleServiceDoc(srvId, idx) {
+            if (!checkedDocsMap[srvId]) checkedDocsMap[srvId] = new Set();
+            if (checkedDocsMap[srvId].has(idx)) checkedDocsMap[srvId].delete(idx);
+            else checkedDocsMap[srvId].add(idx);
+            renderRoute(false);
+        }
+
+        function tickAllDocs(srvId, state) {
+            const s = servicesData.find(x => x.id === srvId);
+            if (!s) return;
+            checkedDocsMap[srvId] = new Set();
+            if (state) {
+                const total = getTotalDocs(s);
+                for (let i = 0; i < total; i++) checkedDocsMap[srvId].add(i);
+            }
+            renderRoute(false);
+        }
+
+        function copyServiceChecklist(srvId) {
+            const s = servicesData.find(x => x.id === srvId);
+            if (!s) return;
+            const t = i18n[currentLang];
+            let text = `*${s.title[currentLang]}*\n`;
+            s.groups.forEach(g => {
+                text += `\n${g.label[currentLang]}:\n`;
+                g.items[currentLang].forEach((it, i) => { text += `${i + 1}. ${it}\n`; });
+            });
+            text += `\n${t.brand_full} (${t.prop_full})\n${t.addr_full} | +91 9403355436`;
+
+            const ta = document.createElement("textarea");
+            ta.value = text;
+            ta.style.position = "fixed";
+            ta.style.opacity = "0";
+            document.body.appendChild(ta);
+            ta.select();
+            try { document.execCommand("copy"); showToast(t.toast_copied); } catch (e) {}
+            document.body.removeChild(ta);
+        }
+
+        function sendServiceWhatsApp(srvId) {
+            const s = servicesData.find(x => x.id === srvId);
+            if (!s) return;
+            const checked = checkedDocsMap[srvId] || new Set();
+            const allItems = [];
+            s.groups.forEach(g => g.items[currentLang].forEach(it => allItems.push(it)));
+
+            const ready = [];
+            const pending = [];
+            allItems.forEach((it, i) => {
+                if (checked.has(i)) ready.push(it);
+                else pending.push(it);
+            });
+
+            let msg = currentLang === "en"
+                ? `Hello Shree Samarth Aaple Sarkar Seva Kendra,\nI want to apply / inquire for *${s.title.en}*.\n`
+                : `नमस्कार श्री समर्थ आपले सरकार सेवा केंद्र,\nमला *${s.title.mr}* साठी अर्ज / चौकशी करायची आहे.\n`;
+
+            if (ready.length > 0) {
+                msg += currentLang === "en" ? `\nReady Documents (${ready.length}/${allItems.length}):\n` : `\nतयार कागदपत्रे (${ready.length}/${allItems.length}):\n`;
+                ready.forEach(it => { msg += `✓ ${it}\n`; });
+            }
+            if (pending.length > 0 && ready.length > 0) {
+                msg += currentLang === "en" ? `\nPending Documents (${pending.length}):\n` : `\nबाकी कागदपत्रे (${pending.length}):\n`;
+                pending.forEach(it => { msg += `• ${it}\n`; });
+            }
+            window.open(`https://wa.me/919403355436?text=${encodeURIComponent(msg)}`, "_blank", "noopener,noreferrer");
+        }
+
+        // ==================== 15. PAGE 4: RECRUITMENT PAGE ====================
+        function buildRecruitmentPage() {
+            const en = currentLang === "en";
+            return `
+            <div class="space-y-6">
+                <div class="flex flex-wrap items-center justify-between gap-3">
+                    <nav class="text-xs font-semibold txt-muted flex items-center gap-1.5">
+                        <a href="#home" class="hover:txt-brand hover:underline">${en ? "Home" : "मुखपृष्ठ"}</a>
+                        <span>›</span>
+                        <span class="txt-brand">${en ? "Recruitment" : "नोकरी भरती"}</span>
+                    </nav>
+                    <a href="#home" class="btn-pill-outline inline-flex items-center gap-1.5 px-4 py-1.5 text-xs font-bold">${ICONS.arrowLeft}<span>${i18n[currentLang].back_btn}</span></a>
+                </div>
+
+                <div class="mandala-section p-6 sm:p-8">
+                    <div class="relative z-10 space-y-5">
+                        <div class="flex flex-wrap items-center justify-between gap-3">
+                            <span class="text-xs font-extrabold px-3.5 py-1 rounded-full border" style="background-color: var(--bg-card); color: var(--text-brand); border-color: var(--border-card);">
+                                ${en ? "Crime Investigation Department (CID) Maharashtra Recruitment 2026" : "गुन्हे अन्वेषण विभाग (CID) महाराष्ट्र भरती २०२६"}
+                            </span>
+                            <span class="text-xs font-extrabold px-3.5 py-1 rounded-full bg-rose-600 text-white">
+                                ${en ? "Last Date: 11 March 2026" : "अंतिम दिनांक: ११ मार्च २०२६"}
+                            </span>
+                        </div>
+
+                        <div>
+                            <h1 class="text-2xl sm:text-3xl font-extrabold txt-brand leading-tight">
+                                ${en ? "Assistant State Examiner of Documents — 16 Posts" : "सहायक शासकीय दस्तऐवज परीक्षक — १६ पदे"}
+                            </h1>
+                            <p class="text-xs sm:text-sm txt-secondary mt-1.5">
+                                ${en ? "All Online, Educational, and Government Scheme forms are filled accurately at our center." : "आमच्या केंद्रावर सर्व प्रकारचे ऑनलाईन अर्ज, शैक्षणिक अर्ज व शासकीय योजना अर्ज अचूक भरून मिळतील."}
+                            </p>
+                        </div>
+
+                        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3.5">
+                            <div class="uidai-card p-4">
+                                <p class="text-[11px] font-bold txt-muted uppercase">${en ? "Vacancies" : "पदसंख्या"}</p>
+                                <p class="text-2xl font-extrabold txt-brand mt-1">${en ? "16 Posts" : "१६ पदे"}</p>
+                            </div>
+                            <div class="uidai-card p-4">
+                                <p class="text-[11px] font-bold txt-muted uppercase">${en ? "Application Fee" : "अर्ज शुल्क"}</p>
+                                <p class="text-sm font-extrabold txt-primary mt-1">${en ? "Open: ₹1,000/-" : "अमागास: ₹१,०००/-"}</p>
+                                <p class="text-xs font-bold txt-secondary">${en ? "Reserved: ₹900/-" : "मागासवर्गीय: ₹९००/-"}</p>
+                            </div>
+                            <div class="uidai-card p-4">
+                                <p class="text-[11px] font-bold txt-muted uppercase">${en ? "Age Limit" : "वयोमर्यादा"}</p>
+                                <p class="text-sm font-extrabold txt-primary mt-1">${en ? "18 to 38 Years" : "१८ ते ३८ वर्षे"}</p>
+                                <p class="text-[11px] txt-secondary">${en ? "(Age relaxation as per advertisement)" : "(जाहिरातीनुसार वयोमर्यादेत सूट)"}</p>
+                            </div>
+                            <div class="uidai-card p-4">
+                                <p class="text-[11px] font-bold txt-muted uppercase">${en ? "Qualification" : "शैक्षणिक पात्रता"}</p>
+                                <p class="text-xs font-bold txt-primary mt-1 leading-snug">${en ? "Science Degree with main subjects Chemistry & Physics or Forensic Science" : "विज्ञान शाखा पदवी (मुख्य विषय रसायन व भौतिकशास्त्र किंवा न्यायसहाय्यक विज्ञान)"}</p>
+                            </div>
+                        </div>
+
+                        <div>
+                            <button onclick="inquireQuick('CID Maharashtra Recruitment 2026 (Assistant State Examiner of Documents - 16 Posts)')" type="button"
+                                    class="inline-flex items-center gap-2 bg-emerald-600 hover:bg-emerald-700 text-white font-bold px-6 py-3 rounded-full text-xs sm:text-sm transition cursor-pointer">
+                                ${ICONS.whatsapp}
+                                <span>${en ? "Apply via WhatsApp" : "अर्ज भरण्यासाठी WhatsApp करा"}</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-4 sm:gap-5">
+                    ${[
+                        { icon: "briefcase", t: { en: "All Online & Govt Exam Forms", mr: "सर्व शासकीय भरती अर्ज" }, d: { en: "MPSC, Police Bharti, Talathi, Railway, Banking & all state/central recruitment applications.", mr: "MPSC, पोलीस भरती, तलाठी, ग्रामसेवक, रेल्वे व सर्व स्पर्धा परीक्षा अर्ज." } },
+                        { icon: "grad", t: { en: "Educational & Scholarship Forms", mr: "शैक्षणिक व शिष्यवृत्ती अर्ज" }, d: { en: "MahaDBT Scholarships, CET/NEET/JEE, College Admissions & PM Vidyalakshmi Education Loan.", mr: "महाडीबीटी शिष्यवृत्ती, CET/NEET/JEE, कॉलेज प्रवेश व पीएम विद्यालक्ष्मी." } },
+                        { icon: "laptop", t: { en: "Government Scheme & Cyber Forms", mr: "शासकीय योजना व सायबर अर्ज" }, d: { en: "All Aaple Sarkar, CSC Digital Seva, PAN Card, Aadhaar Assistance, Printing & Xerox.", mr: "सर्व आपले सरकार, सीएससी, पॅन कार्ड, आधार मदत, प्रिंटिंग व झेरॉक्स सेवा." } }
+                    ].map(c => `
+                        <div class="uidai-card p-6 flex flex-col justify-between space-y-4">
+                            <div>
+                                <div class="w-10 h-10 rounded-xl flex items-center justify-center txt-brand mb-3" style="background-color: var(--bg-navbar);">${ICONS[c.icon]}</div>
+                                <h3 class="text-base font-extrabold txt-primary mb-1.5">${c.t[currentLang]}</h3>
+                                <p class="text-xs sm:text-sm txt-secondary leading-relaxed">${c.d[currentLang]}</p>
+                            </div>
+                            <a href="#contact" class="text-xs font-bold txt-brand hover:underline inline-flex items-center gap-1">${en ? "Contact Us" : "संपर्क साधा"} ${ICONS.arrowRight}</a>
+                        </div>
+                    `).join("")}
+                </div>
+            </div>`;
+        }
+
+        // ==================== 16. PAGE 5: GUIDES & FAQS PAGE ====================
+        function buildGuidesPage() {
+            const en = currentLang === "en";
+            return `
+            <div class="space-y-8">
+                <div class="flex flex-wrap items-center justify-between gap-3">
+                    <nav class="text-xs font-semibold txt-muted flex items-center gap-1.5">
+                        <a href="#home" class="hover:txt-brand hover:underline">${en ? "Home" : "मुखपृष्ठ"}</a>
+                        <span>›</span>
+                        <span class="txt-brand">${en ? "Guides & FAQs" : "मार्गदर्शन व प्रश्न"}</span>
+                    </nav>
+                    <a href="#home" class="btn-pill-outline inline-flex items-center gap-1.5 px-4 py-1.5 text-xs font-bold">${ICONS.arrowLeft}<span>${i18n[currentLang].back_btn}</span></a>
+                </div>
+
+                <section class="space-y-5">
+                    <div>
+                        <h1 class="text-2xl sm:text-3xl font-extrabold txt-brand">${en ? "Step-by-Step Visual Process Guides" : "सेवा मार्गदर्शन (Step-by-Step)"}</h1>
+                        <p class="text-xs sm:text-sm txt-secondary mt-1">${en ? "Simple instructions to prepare your documents before visiting the center." : "अर्ज करण्यापूर्वी आवश्यक प्रक्रिया व कागदपत्रांची सोपी माहिती."}</p>
+                    </div>
+                    <div class="grid grid-cols-1 lg:grid-cols-3 gap-5">
+                        ${guidesData.map(g => `
+                            <article class="uidai-card p-6 flex flex-col justify-between space-y-4">
+                                <div class="space-y-3">
+                                    <span class="inline-block text-[11px] font-bold px-3 py-0.5 rounded-full" style="background-color: var(--bg-navbar); color: var(--text-brand);">${g.tag[currentLang]}</span>
+                                    <h2 class="text-base sm:text-lg font-extrabold txt-primary leading-snug">${g.title[currentLang]}</h2>
+                                    <p class="text-xs txt-secondary leading-relaxed">${g.summary[currentLang]}</p>
+                                    <ul class="space-y-2 pt-2 border-t text-xs txt-primary" style="border-color: var(--border-card);">
+                                        ${g.steps[currentLang].map(st => `<li class="flex items-start gap-2"><span class="text-emerald-600 shrink-0 mt-0.5">•</span><span class="leading-relaxed">${st}</span></li>`).join("")}
+                                    </ul>
+                                </div>
+                                <a href="${g.link}" class="btn-pill-outline inline-flex items-center justify-center gap-1.5 px-4 py-2 text-xs font-bold">
+                                    <span>${en ? "View Related Services" : "संबंधित सेवा पहा"}</span>${ICONS.arrowRight}
+                                </a>
+                            </article>
+                        `).join("")}
+                    </div>
+                </section>
+
+                <section class="mandala-section p-5 sm:p-8">
+                    <div class="relative z-10 space-y-5">
+                        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+                            <h2 class="text-xl sm:text-2xl font-extrabold txt-brand">${en ? "Frequently Asked Questions (FAQs)" : "नेहमी विचारले जाणारे प्रश्न (FAQs)"}</h2>
+                            <input type="text" id="faqSearchInput" value="${faqSearch}"
+                                   class="w-full sm:w-64 px-4 py-2 text-xs sm:text-sm rounded-full border focus:outline-none focus:ring-2 focus:ring-[#231F52]"
+                                   style="background-color: var(--bg-card); border-color: var(--border-card); color: var(--text-primary);"
+                                   placeholder="${en ? "Search FAQs..." : "प्रश्न शोधा..."}">
+                        </div>
+                        <div id="pageFaqList" class="space-y-2.5 max-w-4xl">
+                            ${renderFilteredPageFaqs()}
+                        </div>
+                    </div>
+                </section>
+            </div>`;
+        }
+
+        function renderFilteredPageFaqs() {
+            const q = faqSearch.trim().toLowerCase();
+            const list = faqsData.filter(f =>
+                !q || f.q.en.toLowerCase().includes(q) || f.q.mr.toLowerCase().includes(q) || f.a.en.toLowerCase().includes(q) || f.a.mr.toLowerCase().includes(q)
+            );
+            if (!list.length) {
+                return `<p class="text-xs sm:text-sm txt-muted py-4">${currentLang === "en" ? "No matching FAQs found." : "कोणताही प्रश्न सापडला नाही."}</p>`;
+            }
+            return list.map((f, idx) => renderFaqItem(f, idx, openFaqPage === idx, "togglePageFaq")).join("");
+        }
+
+        function bindFaqSearchEvent() {
+            const inp = document.getElementById("faqSearchInput");
+            if (inp) {
+                inp.addEventListener("input", e => {
+                    faqSearch = e.target.value;
+                    openFaqPage = 0;
+                    const list = document.getElementById("pageFaqList");
+                    if (list) list.innerHTML = renderFilteredPageFaqs();
+                });
+            }
+        }
+
+        function togglePageFaq(idx) {
+            openFaqPage = openFaqPage === idx ? -1 : idx;
+            const list = document.getElementById("pageFaqList");
+            if (list) list.innerHTML = renderFilteredPageFaqs();
+        }
+
+        // ==================== 17. PAGE 6: CONTACT US PAGE ====================
+        function buildContactPage() {
+            const en = currentLang === "en";
+            return `
+            <div class="space-y-6">
+                <div class="flex flex-wrap items-center justify-between gap-3">
+                    <nav class="text-xs font-semibold txt-muted flex items-center gap-1.5">
+                        <a href="#home" class="hover:txt-brand hover:underline">${en ? "Home" : "मुखपृष्ठ"}</a>
+                        <span>›</span>
+                        <span class="txt-brand">${en ? "Contact Us" : "संपर्क"}</span>
+                    </nav>
+                    <a href="#home" class="btn-pill-outline inline-flex items-center gap-1.5 px-4 py-1.5 text-xs font-bold">${ICONS.arrowLeft}<span>${i18n[currentLang].back_btn}</span></a>
+                </div>
+
+                <div class="mandala-section p-6 sm:p-8">
+                    <div class="relative z-10">
+                        <h1 class="text-2xl sm:text-3xl font-extrabold txt-brand">${en ? "Contact & Seva Kendra Details" : "संपर्क व सेवा केंद्राची माहिती"}</h1>
+                        <p class="text-xs sm:text-sm txt-secondary mt-1.5">${en ? "Call us, chat on WhatsApp, or submit the quick inquiry form below." : "कोणत्याही सेवेच्या चौकशीसाठी थेट कॉल करा, WhatsApp करा किंवा खालील फॉर्म भरा."}</p>
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+                    <div class="lg:col-span-5 space-y-3.5">
+                        <div class="uidai-card p-4 flex items-center gap-4">
+                            <span class="w-11 h-11 rounded-full flex items-center justify-center txt-brand shrink-0" style="background-color: var(--bg-navbar);">${ICONS.user}</span>
+                            <div>
+                                <p class="text-[11px] font-bold txt-muted uppercase">${en ? "Proprietor" : "प्रोप्रायटर"}</p>
+                                <p class="text-sm font-extrabold txt-primary">${i18n[currentLang].prop_full}</p>
+                            </div>
+                        </div>
+
+                        <a href="tel:+919403355436" class="uidai-card uidai-card-interactive p-4 flex items-center gap-4">
+                            <span class="w-11 h-11 rounded-full flex items-center justify-center txt-brand shrink-0" style="background-color: var(--bg-navbar);">${ICONS.phone}</span>
+                            <div>
+                                <p class="text-[11px] font-bold txt-muted uppercase">${en ? "Phone / Helpline" : "मोबाईल / हेल्पलाईन"}</p>
+                                <p class="text-base font-extrabold txt-primary">+91 9403355436</p>
+                            </div>
+                        </a>
+
+                        <a href="https://wa.me/919403355436" target="_blank" rel="noopener noreferrer" class="uidai-card uidai-card-interactive p-4 flex items-center gap-4">
+                            <span class="w-11 h-11 rounded-full flex items-center justify-center bg-emerald-600/15 text-emerald-600 shrink-0">${ICONS.whatsapp}</span>
+                            <div>
+                                <p class="text-[11px] font-bold txt-muted uppercase">WhatsApp</p>
+                                <p class="text-base font-extrabold txt-primary">+91 9403355436</p>
+                            </div>
+                        </a>
+
+                        <div class="uidai-card p-4 flex items-start gap-4">
+                            <span class="w-11 h-11 rounded-full flex items-center justify-center txt-brand shrink-0" style="background-color: var(--bg-navbar);">${ICONS.pin}</span>
+                            <div>
+                                <p class="text-[11px] font-bold txt-muted uppercase">${en ? "Address" : "पत्ता"}</p>
+                                <p class="text-sm font-bold txt-primary leading-snug">${i18n[currentLang].addr_full}</p>
+                            </div>
+                        </div>
+
+                        <div class="uidai-card p-4 flex items-start gap-4">
+                            <span class="w-11 h-11 rounded-full flex items-center justify-center txt-brand shrink-0" style="background-color: var(--bg-navbar);">${ICONS.clock}</span>
+                            <div>
+                                <p class="text-[11px] font-bold txt-muted uppercase">${en ? "Office Hours" : "कार्यालयीन वेळ"}</p>
+                                <p class="text-sm font-bold txt-primary">${i18n[currentLang].f_timings_val}</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="lg:col-span-7 uidai-card p-6 sm:p-7">
+                        <h2 class="text-lg sm:text-xl font-extrabold txt-brand mb-1">${en ? "Quick Inquiry Form" : "त्वरित चौकशी फॉर्म"}</h2>
+                        <p class="text-xs txt-secondary mb-5">${en ? "Fill in your details to send a pre-filled WhatsApp inquiry directly to +91 9403355436." : "तुमची माहिती भरा — थेट +91 9403355436 वर WhatsApp संदेश तयार होईल."}</p>
+
+                        <form id="contactInquiryForm" class="space-y-4">
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                                <div>
+                                    <label for="cName" class="block text-xs font-bold txt-primary mb-1.5">${en ? "Full Name *" : "पूर्ण नाव *"}</label>
+                                    <input type="text" id="cName" required placeholder="${en ? "e.g., Rajesh Patil" : "उदा. राजेश पाटील"}"
+                                           class="w-full px-3.5 py-2.5 rounded-xl border text-sm focus:outline-none focus:ring-2 focus:ring-[#231F52]"
+                                           style="background-color: var(--bg-card-subtle); border-color: var(--border-card); color: var(--text-primary);">
+                                </div>
+                                <div>
+                                    <label for="cPhone" class="block text-xs font-bold txt-primary mb-1.5">${en ? "Mobile Number *" : "मोबाईल नंबर *"}</label>
+                                    <input type="tel" id="cPhone" required pattern="[0-9]{10}" maxlength="10" placeholder="${en ? "10-digit mobile number" : "१० अंकी मोबाईल नंबर"}"
+                                           class="w-full px-3.5 py-2.5 rounded-xl border text-sm focus:outline-none focus:ring-2 focus:ring-[#231F52]"
+                                           style="background-color: var(--bg-card-subtle); border-color: var(--border-card); color: var(--text-primary);">
+                                </div>
+                            </div>
+
+                            <div>
+                                <label for="cService" class="block text-xs font-bold txt-primary mb-1.5">${en ? "Select Service *" : "सेवा निवडा *"}</label>
+                                <select id="cService" required class="w-full px-3.5 py-2.5 rounded-xl border text-sm focus:outline-none focus:ring-2 focus:ring-[#231F52]"
+                                        style="background-color: var(--bg-card-subtle); border-color: var(--border-card); color: var(--text-primary);">
+                                    <option value="">${en ? "-- Choose a Service --" : "-- सेवा निवडा --"}</option>
+                                    <option value="${en ? "CID Maharashtra Recruitment 2026 (16 Posts)" : "CID महाराष्ट्र भरती २०२६ (१६ पदे)"}">${en ? "CID Maharashtra Recruitment 2026 (16 Posts)" : "CID महाराष्ट्र भरती २०२६ (१६ पदे)"}</option>
+                                    ${servicesData.map(s => `<option value="${s.title[currentLang]}">${s.title[currentLang]}</option>`).join("")}
+                                </select>
+                            </div>
+
+                            <div>
+                                <label for="cMsg" class="block text-xs font-bold txt-primary mb-1.5">${en ? "Message / Query (Optional)" : "संदेश / प्रश्न (पर्यायी)"}</label>
+                                <textarea id="cMsg" rows="3" placeholder="${en ? "Write your query here..." : "तुमचा प्रश्न येथे लिहा..."}"
+                                          class="w-full px-3.5 py-2.5 rounded-xl border text-sm focus:outline-none focus:ring-2 focus:ring-[#231F52]"
+                                          style="background-color: var(--bg-card-subtle); border-color: var(--border-card); color: var(--text-primary);"></textarea>
+                            </div>
+
+                            <button type="submit" class="w-full bg-emerald-600 hover:bg-emerald-700 text-white font-bold py-3 px-5 rounded-full text-sm transition flex items-center justify-center gap-2 cursor-pointer">
+                                ${ICONS.whatsapp}
+                                <span>${en ? "Send Inquiry on WhatsApp" : "WhatsApp वर चौकशी पाठवा"}</span>
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>`;
+        }
+
+        function bindContactForm() {
+            const form = document.getElementById("contactInquiryForm");
+            if (!form) return;
+            form.addEventListener("submit", e => {
+                e.preventDefault();
+                const name = document.getElementById("cName").value.trim();
+                const phone = document.getElementById("cPhone").value.trim();
+                const srv = document.getElementById("cService").value;
+                const msg = document.getElementById("cMsg").value.trim();
+                let wa = currentLang === "en"
+                    ? `Hello Shree Samarth Aaple Sarkar Seva Kendra,\n*Name:* ${name}\n*Mobile:* ${phone}\n*Service:* ${srv}`
+                    : `नमस्कार श्री समर्थ आपले सरकार सेवा केंद्र,\n*नाव:* ${name}\n*मोबाईल:* ${phone}\n*सेवा:* ${srv}`;
+                if (msg) wa += currentLang === "en" ? `\n*Message:* ${msg}` : `\n*संदेश:* ${msg}`;
+                window.open(`https://wa.me/919403355436?text=${encodeURIComponent(wa)}`, "_blank", "noopener,noreferrer");
+                showToast(currentLang === "en" ? "Opening WhatsApp inquiry..." : "WhatsApp वर चौकशी उघडत आहे...");
+                form.reset();
+            });
+        }
+
+        function inquireQuick(topic) {
+            const msg = currentLang === "en"
+                ? `Hello Shree Samarth Aaple Sarkar Seva Kendra, I want to inquire about *${topic}*.`
+                : `नमस्कार श्री समर्थ आपले सरकार सेवा केंद्र, मला *${topic}* बद्दल माहिती हवी आहे.`;
+            window.open(`https://wa.me/919403355436?text=${encodeURIComponent(msg)}`, "_blank", "noopener,noreferrer");
+        }
+
+        // ==================== 18. TOAST & INIT ====================
+        let toastTimer;
+        function showToast(msg) {
+            const t = document.getElementById("toast");
+            document.getElementById("toastMessage").textContent = msg;
+            t.classList.remove("hidden");
+            clearTimeout(toastTimer);
+            toastTimer = setTimeout(() => t.classList.add("hidden"), 2500);
+        }
+
+        applyFontSize(fontSizePx);
+        applyTheme(currentTheme);
+        applyLanguage(currentLang);
+    </script>
+</body>
+</html> 
